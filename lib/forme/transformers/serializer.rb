@@ -33,7 +33,11 @@ module Forme
       when Date
         format_date(tag)
       when BigDecimal
-        tag.to_s('F')
+        if tag.exponent.abs > 20
+          tag.to_s
+        else
+          tag.to_s('F')
+        end
       when Raw
         tag.to_s
       else

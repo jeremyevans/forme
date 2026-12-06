@@ -784,6 +784,11 @@ describe "Forme plain forms" do
     @f.tag(:div, :foo=>BigDecimal('10000.010')).must_equal '<div foo="10000.01"></div>'
   end
 
+  it "should format large bigdecimals in scientific notation" do
+    d = BigDecimal('10.1e20')
+    @f.tag(:div, :foo=>d).must_equal "<div foo=\"#{d}\"></div>"
+  end
+
   it "inputs should accept a :wrapper option to use a custom wrapper" do
     @f.input(:text, :wrapper=>:li).must_equal '<li><input type="text"></li>'
   end
