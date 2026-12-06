@@ -49,6 +49,7 @@ Roda::RodaPlugins::FormeSet
 <div id='class-list'>
 <h2>Classes and Modules</h2>
 <ol>
+<li><a href="FormeSet/ClassMethods.html">Roda::RodaPlugins::FormeSet::ClassMethods</a></li>
 <li><a href="FormeSet/InstanceMethods.html">Roda::RodaPlugins::FormeSet::InstanceMethods</a></li>
 <li><a href="FormeSet/Error.html">Roda::RodaPlugins::FormeSet::Error</a></li>
 </ol>
@@ -95,7 +96,7 @@ Roda::RodaPlugins::FormeSet
 </a>
 <pre id='method-c-configure-source'>   <span class="ruby-comment"># File lib/roda/plugins/forme_set.rb</span>
 <span class="line-num">15</span> <span class="ruby-keyword">def</span> <span class="ruby-keyword">self</span>.<span class="ruby-identifier ruby-title">configure</span>(<span class="ruby-identifier">app</span>, <span class="ruby-identifier">opts</span> = <span class="ruby-constant">OPTS</span>, <span class="ruby-operator">&amp;</span><span class="ruby-identifier">block</span>)
-<span class="line-num">16</span>   <span class="ruby-keyword">unless</span> <span class="ruby-identifier">app</span>.<span class="ruby-identifier">opts</span>[<span class="ruby-value">:forme_set_hmac_secret</span>] = <span class="ruby-identifier">opts</span>[<span class="ruby-value">:secret</span>] <span class="ruby-operator">||</span> <span class="ruby-identifier">app</span>.<span class="ruby-identifier">opts</span>[<span class="ruby-value">:forme_set_hmac_secret</span>]
+<span class="line-num">16</span>   <span class="ruby-keyword">unless</span> <span class="ruby-identifier">app</span>.<span class="ruby-identifier">opts</span>[<span class="ruby-value">:forme_set_hmac_secret</span>] = <span class="ruby-identifier">opts</span>[<span class="ruby-value">:secret</span>] <span class="ruby-operator">||</span> <span class="ruby-identifier">app</span>.<span class="ruby-identifier">forme_set_hmac_secret</span>
 <span class="line-num">17</span>     <span class="ruby-identifier">raise</span> <span class="ruby-constant">RodaError</span>, <span class="ruby-string">&quot;must provide :secret option to forme_set plugin&quot;</span>
 <span class="line-num">18</span>   <span class="ruby-keyword">end</span>
 <span class="line-num">19</span> 
@@ -114,7 +115,7 @@ Roda::RodaPlugins::FormeSet
 </div>
 <div class='description'>
 
-<p>Require the forme_route_csrf plugin.</p>
+<p>Require the <a href="../../../files/lib/roda/plugins/forme_route_csrf_rb.html">forme_route_csrf</a> plugin.</p>
 
 </div>
 <div class='source'>

@@ -124,13 +124,17 @@ Superclass:
 <span class="line-num">33</span>   <span class="ruby-keyword">when</span> <span class="ruby-constant">Date</span>
 <span class="line-num">34</span>     <span class="ruby-identifier">format_date</span>(<span class="ruby-identifier">tag</span>)
 <span class="line-num">35</span>   <span class="ruby-keyword">when</span> <span class="ruby-constant">BigDecimal</span>
-<span class="line-num">36</span>     <span class="ruby-identifier">tag</span>.<span class="ruby-identifier">to_s</span>(<span class="ruby-string">&#39;F&#39;</span>)
-<span class="line-num">37</span>   <span class="ruby-keyword">when</span> <span class="ruby-constant">Raw</span>
-<span class="line-num">38</span>     <span class="ruby-identifier">tag</span>.<span class="ruby-identifier">to_s</span>
-<span class="line-num">39</span>   <span class="ruby-keyword">else</span>
-<span class="line-num">40</span>     <span class="ruby-constant">Forme</span>.<span class="ruby-identifier">h</span>(<span class="ruby-identifier">tag</span>)
-<span class="line-num">41</span>   <span class="ruby-keyword">end</span>
-<span class="line-num">42</span> <span class="ruby-keyword">end</span></pre>
+<span class="line-num">36</span>     <span class="ruby-keyword">if</span> <span class="ruby-identifier">tag</span>.<span class="ruby-identifier">exponent</span>.<span class="ruby-identifier">abs</span> <span class="ruby-operator">&gt;</span> <span class="ruby-value">20</span>
+<span class="line-num">37</span>       <span class="ruby-identifier">tag</span>.<span class="ruby-identifier">to_s</span>
+<span class="line-num">38</span>     <span class="ruby-keyword">else</span>
+<span class="line-num">39</span>       <span class="ruby-identifier">tag</span>.<span class="ruby-identifier">to_s</span>(<span class="ruby-string">&#39;F&#39;</span>)
+<span class="line-num">40</span>     <span class="ruby-keyword">end</span>
+<span class="line-num">41</span>   <span class="ruby-keyword">when</span> <span class="ruby-constant">Raw</span>
+<span class="line-num">42</span>     <span class="ruby-identifier">tag</span>.<span class="ruby-identifier">to_s</span>
+<span class="line-num">43</span>   <span class="ruby-keyword">else</span>
+<span class="line-num">44</span>     <span class="ruby-constant">Forme</span>.<span class="ruby-identifier">h</span>(<span class="ruby-identifier">tag</span>)
+<span class="line-num">45</span>   <span class="ruby-keyword">end</span>
+<span class="line-num">46</span> <span class="ruby-keyword">end</span></pre>
 </div>
 </div>
 <div class='method public-instance' id='method-method-i-serialize_close'>
@@ -149,9 +153,9 @@ Superclass:
 [show source]
 </a>
 <pre id='method-i-serialize_close-source'>   <span class="ruby-comment"># File lib/forme/transformers/serializer.rb</span>
-<span class="line-num">50</span> <span class="ruby-keyword">def</span> <span class="ruby-identifier ruby-title">serialize_close</span>(<span class="ruby-identifier">tag</span>)
-<span class="line-num">51</span>   <span class="ruby-node">&quot;&lt;/#{tag.type}&gt;&quot;</span>
-<span class="line-num">52</span> <span class="ruby-keyword">end</span></pre>
+<span class="line-num">54</span> <span class="ruby-keyword">def</span> <span class="ruby-identifier ruby-title">serialize_close</span>(<span class="ruby-identifier">tag</span>)
+<span class="line-num">55</span>   <span class="ruby-node">&quot;&lt;/#{tag.type}&gt;&quot;</span>
+<span class="line-num">56</span> <span class="ruby-keyword">end</span></pre>
 </div>
 </div>
 <div class='method public-instance' id='method-method-i-serialize_open'>
@@ -170,9 +174,9 @@ Superclass:
 [show source]
 </a>
 <pre id='method-i-serialize_open-source'>   <span class="ruby-comment"># File lib/forme/transformers/serializer.rb</span>
-<span class="line-num">45</span> <span class="ruby-keyword">def</span> <span class="ruby-identifier ruby-title">serialize_open</span>(<span class="ruby-identifier">tag</span>)
-<span class="line-num">46</span>   <span class="ruby-node">&quot;&lt;#{tag.type}#{attr_html(tag.attr)}&gt;&quot;</span>
-<span class="line-num">47</span> <span class="ruby-keyword">end</span></pre>
+<span class="line-num">49</span> <span class="ruby-keyword">def</span> <span class="ruby-identifier ruby-title">serialize_open</span>(<span class="ruby-identifier">tag</span>)
+<span class="line-num">50</span>   <span class="ruby-node">&quot;&lt;#{tag.type}#{attr_html(tag.attr)}&gt;&quot;</span>
+<span class="line-num">51</span> <span class="ruby-keyword">end</span></pre>
 </div>
 </div>
 </div>

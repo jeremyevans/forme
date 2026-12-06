@@ -33,7 +33,14 @@ CHANGELOG
 <div id='content'>
 <div id='text'>
 <div id='description'>
-<h3 id="label-2.7.0+-282025-09-16-29">2.7.0 (2025-09-16)<span><a href="#label-2.7.0+-282025-09-16-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-2.8.0+-282026-12-06-29"><a href="#label-2.8.0+-282026-12-06-29">2.8.0 (2026-12-06)</a></h3>
+<ul><li>
+<p>Format BigDecimal with absolute exponent over 20 using scientific notation (jeremyevans)</p>
+</li><li>
+<p>Use Roda::RodaPlugins.opt_attr_reader if available for slight performance improvement (jeremyevans)</p>
+</li></ul>
+
+<h3 id="label-2.7.0+-282025-09-16-29"><a href="#label-2.7.0+-282025-09-16-29">2.7.0 (2025-09-16)</a></h3>
 <ul><li>
 <p>Omit closing / for void element tags (only used previously for xhtml compliance) (jeremyevans)</p>
 </li><li>
@@ -50,9 +57,9 @@ CHANGELOG
 <p>Add Serializer#self_closing_tag? private method for easier overriding in subclasses (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-2.6.0+-282024-06-18-29">2.6.0 (2024-06-18)<span><a href="#label-2.6.0+-282024-06-18-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-2.6.0+-282024-06-18-29"><a href="#label-2.6.0+-282024-06-18-29">2.6.0 (2024-06-18)</a></h3>
 <ul><li>
-<p>Add <a href="../classes/Roda.html"><code>Roda</code></a> forme_erubi_capture_block plugin to support erubi/capture_block &lt;%= form do %&gt; &lt;% end %&gt; tags (jeremyevans)</p>
+<p>Add <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_erubi_capture_block_rb.html">forme_erubi_capture_block</a> plugin to support erubi/capture_block &lt;%= form do %&gt; &lt;% end %&gt; tags (jeremyevans)</p>
 </li><li>
 <p>Support :hr as select option value to use a hr tag instead of an option tag (jeremyevans)</p>
 </li><li>
@@ -61,7 +68,7 @@ CHANGELOG
 <p>Support minlength option as attribute for text inputs (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-2.5.0+-282024-02-13-29">2.5.0 (2024-02-13)<span><a href="#label-2.5.0+-282024-02-13-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-2.5.0+-282024-02-13-29"><a href="#label-2.5.0+-282024-02-13-29">2.5.0 (2024-02-13)</a></h3>
 <ul><li>
 <p>Add hidden inputs to work with formaction/formmethod support in <a href="../classes/Roda.html"><code>Roda</code></a> 3.77+ route_csrf plugin (jeremyevans)</p>
 </li><li>
@@ -70,30 +77,30 @@ CHANGELOG
 <p>Support emit: false option for non-rails template forms allowing block based form use without appending to template (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-2.4.1+-282023-09-19-29">2.4.1 (2023-09-19)<span><a href="#label-2.4.1+-282023-09-19-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-2.4.1+-282023-09-19-29"><a href="#label-2.4.1+-282023-09-19-29">2.4.1 (2023-09-19)</a></h3>
 <ul><li>
 <p>Add dependency on bigdecimal, as bigdecimal is moving from standard library to bundled gem in Ruby 3.4 (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-2.4.0+-282023-04-05-29">2.4.0 (2023-04-05)<span><a href="#label-2.4.0+-282023-04-05-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-2.4.0+-282023-04-05-29"><a href="#label-2.4.0+-282023-04-05-29">2.4.0 (2023-04-05)</a></h3>
 <ul><li>
 <p>Support Sequel::Model#forme_use_required_abbr? to control whether to add abbr * tag for required inputs (jeremyevans) (#105)</p>
 </li><li>
 <p>Make select input with option groups and a :value option correctly set selected attribute on options in all optgroups (v-kolesnikov) (#111, #110)</p>
 </li><li>
-<p>Make <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin only include metadata for inputs in the same form, and not inputs on other forms on the same page (jeremyevans) (#109)</p>
+<p>Make <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin only include metadata for inputs in the same form, and not inputs on other forms on the same page (jeremyevans) (#109)</p>
 </li><li>
 <p>Use erb/escape for faster HTML escaping if available (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-2.3.0+-282022-11-15-29">2.3.0 (2022-11-15)<span><a href="#label-2.3.0+-282022-11-15-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-2.3.0+-282022-11-15-29"><a href="#label-2.3.0+-282022-11-15-29">2.3.0 (2022-11-15)</a></h3>
 <ul><li>
 <p>Add forme/bs5 for Bootstrap 5 support (janko) (#106)</p>
 </li><li>
-<p>Raise exception if attempting to load <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin without setting :secret option (janko) (#104)</p>
+<p>Raise exception if attempting to load <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin without setting :secret option (janko) (#104)</p>
 </li></ul>
 
-<h3 id="label-2.2.0+-282022-06-28-29">2.2.0 (2022-06-28)<span><a href="#label-2.2.0+-282022-06-28-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-2.2.0+-282022-06-28-29"><a href="#label-2.2.0+-282022-06-28-29">2.2.0 (2022-06-28)</a></h3>
 <ul><li>
 <p>Use inputmode and pattern attributes instead of type=number for integer fields in the <a href="../classes/Sequel.html"><code>Sequel</code></a> forme plugin (jeremyevans)</p>
 </li><li>
@@ -104,7 +111,7 @@ CHANGELOG
 <p>Set aria-describedby attribute automatically even if :error_id is given manually (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-2.1.0+-282022-05-25-29">2.1.0 (2022-05-25)<span><a href="#label-2.1.0+-282022-05-25-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-2.1.0+-282022-05-25-29"><a href="#label-2.1.0+-282022-05-25-29">2.1.0 (2022-05-25)</a></h3>
 <ul><li>
 <p>Avoid hidden inputs inside tbody tags in subform in the Sequel::Model support, since that results in invalid HTML (jeremyevans)</p>
 </li><li>
@@ -115,7 +122,7 @@ CHANGELOG
 <p>Remove deprecated Form :hidden_tags option (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-2.0.0+-282021-11-30-29">2.0.0 (2021-11-30)<span><a href="#label-2.0.0+-282021-11-30-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-2.0.0+-282021-11-30-29"><a href="#label-2.0.0+-282021-11-30-29">2.0.0 (2021-11-30)</a></h3>
 <ul><li>
 <p>Remove Tag#<< method (jeremyevans)</p>
 </li><li>
@@ -141,7 +148,7 @@ CHANGELOG
 </li><li>
 <p>Refactor internals, switch template integration to use delegation instead of inheritance (jeremyevans)</p>
 </li><li>
-<p>Add <a href="../classes/Roda.html"><code>Roda</code></a> forme_erubi_capture plugin to support erubi/capture_end &lt;%|= form do %&gt; &lt;%| end %&gt; tags (jeremyevans)</p>
+<p>Add <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_erubi_capture_rb.html">forme_erubi_capture</a> plugin to support erubi/capture_end &lt;%|= form do %&gt; &lt;%| end %&gt; tags (jeremyevans)</p>
 </li><li>
 <p>Make bs3 formatter automatically setup aria-invalid and aria-describedby attributes for errors (waiting-for-dev) (#96)</p>
 </li><li>
@@ -150,9 +157,9 @@ CHANGELOG
 <p>Drop support for Ruby 1.8 (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-1.12.0+-282021-08-25-29">1.12.0 (2021-08-25)<span><a href="#label-1.12.0+-282021-08-25-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-1.12.0+-282021-08-25-29"><a href="#label-1.12.0+-282021-08-25-29">1.12.0 (2021-08-25)</a></h3>
 <ul><li>
-<p>Make forme_set <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin handle frozen Sequel::Model instances (jeremyevans)</p>
+<p>Make <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin handle frozen Sequel::Model instances (jeremyevans)</p>
 </li><li>
 <p>Do not override an error on a field when using the <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin if :error option is already given (jeremyevans)</p>
 </li><li>
@@ -161,18 +168,18 @@ CHANGELOG
 <p>Make :select_options option for date/datetime selects support providing both option texts and option values using a 2 element array (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-1.11.0+-282020-01-03-29">1.11.0 (2020-01-03)<span><a href="#label-1.11.0+-282020-01-03-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-1.11.0+-282020-01-03-29"><a href="#label-1.11.0+-282020-01-03-29">1.11.0 (2020-01-03)</a></h3>
 <ul><li>
-<p>Add <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin, using HMACed form metadata to automatically handle submitted form parameters (jeremyevans)</p>
+<p>Add <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin, using HMACed form metadata to automatically handle submitted form parameters (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-1.10.0+-282019-05-13-29">1.10.0 (2019-05-13)<span><a href="#label-1.10.0+-282019-05-13-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-1.10.0+-282019-05-13-29"><a href="#label-1.10.0+-282019-05-13-29">1.10.0 (2019-05-13)</a></h3>
 <ul><li>
 <p>Make readonly formatter ignore hidden inputs (jeremyevans)</p>
 </li><li>
 <p>Add :select_labels for date inputs using :as=&gt;:select to use labels for the inputs for better accessibility (jeremyevans)</p>
 </li><li>
-<p>Add :after_legend error_handler for adding error message after legend when using :legend labeler (jeremyevans)</p>
+<p>Add :after_legend <a href="lib/forme/transformers/error_handler_rb.html">error_handler</a> for adding error message after legend when using :legend labeler (jeremyevans)</p>
 </li><li>
 <p>Add aria-describedby to all inputs with errors where possible for better accessibility (jeremyevans)</p>
 </li><li>
@@ -189,11 +196,11 @@ CHANGELOG
 <p>Avoid calling Proc.new with an implicit block, which is deprecated starting in ruby 2.7 (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-1.9.0+-282018-11-16-29">1.9.0 (2018-11-16)<span><a href="#label-1.9.0+-282018-11-16-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-1.9.0+-282018-11-16-29"><a href="#label-1.9.0+-282018-11-16-29">1.9.0 (2018-11-16)</a></h3>
 <ul><li>
 <p>Automatically add maxlength attributes to text and textarea inputs in the <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin based on maximum database column length (jeremyevans)</p>
 </li><li>
-<p>Make forme_set <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin recognize default formatter changes set via with_opts (jeremyevans)</p>
+<p>Make <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin recognize default formatter changes set via with_opts (jeremyevans)</p>
 </li><li>
 <p>Use div with nested p tags instead of spans for readonly textarea inputs (jeremyevans)</p>
 </li><li>
@@ -204,11 +211,11 @@ CHANGELOG
 <p>Correctly handle :value=&gt;false option and false option values in select, radioset, and checkboxset inputs (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-1.8.0+-282018-06-11-29">1.8.0 (2018-06-11)<span><a href="#label-1.8.0+-282018-06-11-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-1.8.0+-282018-06-11-29"><a href="#label-1.8.0+-282018-06-11-29">1.8.0 (2018-06-11)</a></h3>
 <ul><li>
 <p>Add support for :errors form option for setting error information for multiple inputs, similar to :values form option (adam12) (#32)</p>
 </li><li>
-<p>Add <a href="../classes/Roda.html"><code>Roda</code></a> forme_route_csrf plugin using route_csrf plugin for request-specific CSRF tokens (jeremyevans)</p>
+<p>Add <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_route_csrf_rb.html">forme_route_csrf</a> plugin using route_csrf plugin for request-specific CSRF tokens (jeremyevans)</p>
 </li><li>
 <p>Add forme_default_request_method as a method to check for object forms, setting the default form method (jeremyevans)</p>
 </li><li>
@@ -221,7 +228,7 @@ CHANGELOG
 <p>Ignore default values for <a href="../classes/Sequel.html"><code>Sequel</code></a> inputs when type: :file option is used (janko-m) (#24)</p>
 </li></ul>
 
-<h3 id="label-1.7.0+-282018-02-07-29">1.7.0 (2018-02-07)<span><a href="#label-1.7.0+-282018-02-07-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-1.7.0+-282018-02-07-29"><a href="#label-1.7.0+-282018-02-07-29">1.7.0 (2018-02-07)</a></h3>
 <ul><li>
 <p>Have radioset and checkboxset inputs respect :error_attr option (jeremyevans)</p>
 </li><li>
@@ -230,9 +237,9 @@ CHANGELOG
 <p>Use milliseconds instead of microseconds for serializing Time and DateTime values, since that’s what datetime-local inputs support (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-1.6.0+-282017-05-03-29">1.6.0 (2017-05-03)<span><a href="#label-1.6.0+-282017-05-03-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-1.6.0+-282017-05-03-29"><a href="#label-1.6.0+-282017-05-03-29">1.6.0 (2017-05-03)</a></h3>
 <ul><li>
-<p>Use thead/tbody tags for table inputs_wrapper transformer and <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin subform :grid option (jeremyevans)</p>
+<p>Use thead/tbody tags for table <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> transformer and <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin subform :grid option (jeremyevans)</p>
 </li><li>
 <p>Do not create a hidden input for checkboxes when using disabled/readonly formatters (jeremyevans)</p>
 </li><li>
@@ -241,18 +248,18 @@ CHANGELOG
 <p>Allow :label_attr for checkboxset and radioset to set attributes for individual labels in the set (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-1.5.0+-282016-08-09-29">1.5.0 (2016-08-09)<span><a href="#label-1.5.0+-282016-08-09-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-1.5.0+-282016-08-09-29"><a href="#label-1.5.0+-282016-08-09-29">1.5.0 (2016-08-09)</a></h3>
 <ul><li>
-<p>Add forme_set <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin, for handling the intake of submitted params based on form fields (jeremyevans)</p>
+<p>Add <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin, for handling the intake of submitted params based on form fields (jeremyevans)</p>
 </li><li>
 <p>Only add csrf tag in forme/erb support if there is a current session in the environment (jeremyevans)</p>
 </li><li>
 <p>Fix frozen string literal issue in explicit labeler (jeremyevans)</p>
 </li><li>
-<p>Add forme_i18n <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin, for internalization support (badosu) (#15)</p>
+<p>Add <a href="lib/sequel/plugins/forme_i18n_rb.html">forme_i18n</a> <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin, for internalization support (badosu) (#15)</p>
 </li></ul>
 
-<h3 id="label-1.4.0+-282016-02-01-29">1.4.0 (2016-02-01)<span><a href="#label-1.4.0+-282016-02-01-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-1.4.0+-282016-02-01-29"><a href="#label-1.4.0+-282016-02-01-29">1.4.0 (2016-02-01)</a></h3>
 <ul><li>
 <p>Ignore submit buttons when using the :readonly formatter (jeremyevans)</p>
 </li><li>
@@ -269,7 +276,7 @@ CHANGELOG
 <p>Support an :html option in the default formatter to override the HTML created (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-1.3.0+-282015-04-17-29">1.3.0 (2015-04-17)<span><a href="#label-1.3.0+-282015-04-17-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-1.3.0+-282015-04-17-29"><a href="#label-1.3.0+-282015-04-17-29">1.3.0 (2015-04-17)</a></h3>
 <ul><li>
 <p>Support option groups in select, checkboxset, and radioset inputs via :optgroups option (jeremyevans)</p>
 </li><li>
@@ -294,7 +301,7 @@ CHANGELOG
 <p>Handle error messages on the underlying column in pg_array_to_many associations (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-1.2.0+-282014-11-06-29">1.2.0 (2014-11-06)<span><a href="#label-1.2.0+-282014-11-06-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-1.2.0+-282014-11-06-29"><a href="#label-1.2.0+-282014-11-06-29">1.2.0 (2014-11-06)</a></h3>
 <ul><li>
 <p>Support pg_array_to_many associations in the <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin, treating them similarly to other *_to_many associations (jeremyevans)</p>
 </li><li>
@@ -307,7 +314,7 @@ CHANGELOG
 <p>Support :size option for select inputs (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-1.1.0+-282014-09-07-29">1.1.0 (2014-09-07)<span><a href="#label-1.1.0+-282014-09-07-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-1.1.0+-282014-09-07-29"><a href="#label-1.1.0+-282014-09-07-29">1.1.0 (2014-09-07)</a></h3>
 <ul><li>
 <p>Make form without a block in the ERB integration still use hidden tags if method is post (jeremyevans)</p>
 </li><li>
@@ -316,7 +323,7 @@ CHANGELOG
 <p>Allow using nil as explicit transformer value when creating a Form, to disable default transformer (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-1.0.0+-282014-07-30-29">1.0.0 (2014-07-30)<span><a href="#label-1.0.0+-282014-07-30-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-1.0.0+-282014-07-30-29"><a href="#label-1.0.0+-282014-07-30-29">1.0.0 (2014-07-30)</a></h3>
 <ul><li>
 <p>Add roda plugin for forme (jeremyevans)</p>
 </li><li>
@@ -325,7 +332,7 @@ CHANGELOG
 <p>Do not extend objects at runtime when using the <a href="../classes/Sequel.html"><code>Sequel</code></a> support (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-0.10.0+-282014-07-01-29">0.10.0 (2014-07-01)<span><a href="#label-0.10.0+-282014-07-01-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-0.10.0+-282014-07-01-29"><a href="#label-0.10.0+-282014-07-01-29">0.10.0 (2014-07-01)</a></h3>
 <ul><li>
 <p>Use [] instead of send to get input value for object forms if object is a hash (jeremyevans)</p>
 </li><li>
@@ -341,15 +348,15 @@ CHANGELOG
 </li><li>
 <p>Support changing the object for a Form temporarily using with_opts(:obj=&gt;new_obj) (jeremyevans)</p>
 </li><li>
-<p>Add :table, :tr, :ol, and :fieldset_ol wrappers, which automatically set wrapper and inputs_wrapper appropriately (jeremyevans)</p>
+<p>Add :table, :tr, :ol, and :fieldset_ol wrappers, which automatically set wrapper and <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> appropriately (jeremyevans)</p>
 </li><li>
 <p>Add subform :grid option in <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin, for more compact editing of nested *_to_many associations (jeremyevans)</p>
 </li><li>
-<p>Make table inputs_wrapper accept a :labels option and automatically set up th tags with the labels for each column (jeremyevans)</p>
+<p>Make table <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> accept a :labels option and automatically set up th tags with the labels for each column (jeremyevans)</p>
 </li><li>
-<p>Form#inputs now accepts a :nested_inputs_wrapper option to set default inputs_wrapper transformer inside the block (jeremyevans)</p>
+<p>Form#inputs now accepts a :nested_inputs_wrapper option to set default <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> transformer inside the block (jeremyevans)</p>
 </li><li>
-<p>Add tr inputs_wrapper and td wrapper, for horizontal layout of inputs inside a table (jeremyevans)</p>
+<p>Add tr <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> and td wrapper, for horizontal layout of inputs inside a table (jeremyevans)</p>
 </li><li>
 <p>Form#inputs now accepts transformer options (e.g :wrapper) and automatically calls with_opts (jeremyevans)</p>
 </li><li>
@@ -361,11 +368,11 @@ CHANGELOG
 </li><li>
 <p>Remove Form#use_serializer and Serializer module (jeremyevans)</p>
 </li><li>
-<p>table inputs_wrapper now respects the :legend and :legend_attr options, using a caption (jeremyevans)</p>
+<p>table <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> now respects the :legend and :legend_attr options, using a caption (jeremyevans)</p>
 </li><li>
 <p>ol, div, and table inputs_wrappers now respect the :attr option (jeremyevans)</p>
 </li><li>
-<p>Make subform always use the inputs_wrapper, even if :inputs is not given (jeremyevans)</p>
+<p>Make subform always use the <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a>, even if :inputs is not given (jeremyevans)</p>
 </li><li>
 <p>Allow input_defaults to work with symbol keys for inputs that use symbol types (jeremyevans)</p>
 </li><li>
@@ -382,17 +389,17 @@ CHANGELOG
 <p>Move namespace handling from <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin into the core (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-0.9.2+-282014-04-10-29">0.9.2 (2014-04-10)<span><a href="#label-0.9.2+-282014-04-10-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-0.9.2+-282014-04-10-29"><a href="#label-0.9.2+-282014-04-10-29">0.9.2 (2014-04-10)</a></h3>
 <ul><li>
 <p>Make association_select_options compatible with <a href="../classes/Sequel.html"><code>Sequel</code></a> 4.10+ (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-0.9.1+-282013-12-18-29">0.9.1 (2013-12-18)<span><a href="#label-0.9.1+-282013-12-18-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-0.9.1+-282013-12-18-29"><a href="#label-0.9.1+-282013-12-18-29">0.9.1 (2013-12-18)</a></h3>
 <ul><li>
 <p>Use a tri-valued select box by default for boolean inputs with :required=&gt;false option (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-0.9.0+-282013-12-13-29">0.9.0 (2013-12-13)<span><a href="#label-0.9.0+-282013-12-13-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-0.9.0+-282013-12-13-29"><a href="#label-0.9.0+-282013-12-13-29">0.9.0 (2013-12-13)</a></h3>
 <ul><li>
 <p>Support :input_defaults Form option for setting defaults for inputs by type (jeremyevans)</p>
 </li><li>
@@ -411,7 +418,7 @@ CHANGELOG
 <p>The :name_method option used for associations in the <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin now allows for arbitrary callables (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-0.8.0+-282013-10-30-29">0.8.0 (2013-10-30)<span><a href="#label-0.8.0+-282013-10-30-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-0.8.0+-282013-10-30-29"><a href="#label-0.8.0+-282013-10-30-29">0.8.0 (2013-10-30)</a></h3>
 <ul><li>
 <p>form calls without block or :inputs or :button options are now handled correctly in the Sinatra integration (jeremyevans)</p>
 </li><li>
@@ -424,7 +431,7 @@ CHANGELOG
 <p><a href="../classes/ActiveSupport/SafeBuffer.html"><code>ActiveSupport::SafeBuffer</code></a> objects are now automatically treated as raw in the Rails integration (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-0.7.0+-282012-05-02-29">0.7.0 (2012-05-02)<span><a href="#label-0.7.0+-282012-05-02-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-0.7.0+-282012-05-02-29"><a href="#label-0.7.0+-282012-05-02-29">0.7.0 (2012-05-02)</a></h3>
 <ul><li>
 <p>Support :label_position option in both of the labelers, can be set to :before or :after to override the default (jeremyevans)</p>
 </li><li>
@@ -453,7 +460,7 @@ CHANGELOG
 <p>Support overriding the true/false label and values for select boolean fields in the <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-0.6.0+-282011-08-01-29">0.6.0 (2011-08-01)<span><a href="#label-0.6.0+-282011-08-01-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-0.6.0+-282011-08-01-29"><a href="#label-0.6.0+-282011-08-01-29">0.6.0 (2011-08-01)</a></h3>
 <ul><li>
 <p>Fix wrapping for :as=&gt;:radio boolean fields to handle them like association :as=&gt;:radio fields (jeremyevans)</p>
 </li><li>
@@ -467,7 +474,7 @@ CHANGELOG
 </li><li>
 <p>Add the label before the error option, so the error always comes after the label (jeremyevans)</p>
 </li><li>
-<p>Always add error class to formatted input tag, regardless of error_handler (jeremyevans)</p>
+<p>Always add error class to formatted input tag, regardless of <a href="lib/forme/transformers/error_handler_rb.html">error_handler</a> (jeremyevans)</p>
 </li><li>
 <p>Add labels to inputs for fields that the object doesn’t respond to in the <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin (jeremyevans)</p>
 </li><li>
@@ -475,7 +482,7 @@ CHANGELOG
 </li><li>
 <p>Handle errors on all inputs in the <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin, not just those backed by columns (jeremyevans)</p>
 </li><li>
-<p>Fix default error_handler if input yields an area of tags (jeremyevans)</p>
+<p>Fix default <a href="lib/forme/transformers/error_handler_rb.html">error_handler</a> if input yields an area of tags (jeremyevans)</p>
 </li><li>
 <p>Support :as=&gt;:radio option for boolean fields in the <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin (jeremyevans)</p>
 </li><li>
@@ -488,7 +495,7 @@ CHANGELOG
 <p>Add required * to label even if :label is already specified in the <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin (jeremyevans)</p>
 </li></ul>
 
-<h3 id="label-0.5.0+-282011-07-01-29">0.5.0 (2011-07-01)<span><a href="#label-0.5.0+-282011-07-01-29">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-0.5.0+-282011-07-01-29"><a href="#label-0.5.0+-282011-07-01-29">0.5.0 (2011-07-01)</a></h3>
 <ul><li>
 <p>Initial Release</p>
 </li></ul>

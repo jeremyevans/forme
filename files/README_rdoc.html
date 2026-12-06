@@ -33,7 +33,7 @@ README.rdoc
 <div id='content'>
 <div id='text'>
 <div id='description'>
-<h1 id="label-Forme"><a href="../classes/Forme.html"><code>Forme</code></a><span><a href="#label-Forme">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Forme"><a href="#label-Forme"><a href="../classes/Forme.html"><code>Forme</code></a></a></h1>
 
 <p><a href="../classes/Forme.html"><code>Forme</code></a> is a HTML forms library for ruby with the following goals:</p>
 <ol><li>
@@ -48,7 +48,7 @@ README.rdoc
 <p>Integrate easily into web frameworks</p>
 </li></ol>
 
-<h1 id="label-Introduction">Introduction<span><a href="#label-Introduction">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Introduction"><a href="#label-Introduction">Introduction</a></h1>
 
 <p><a href="../classes/Forme.html"><code>Forme</code></a> is designed to make creating HTML forms easier.  Flexibility and ease of use are the primary objectives.  Here’s a basic example, showing usage without a related object:</p>
 
@@ -103,12 +103,12 @@ README.rdoc
 
 <p>This allows you to reuse the same form code in multiple contexts, which can save considerable development time.</p>
 
-<h1 id="label-Installation">Installation<span><a href="#label-Installation">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Installation"><a href="#label-Installation">Installation</a></h1>
 
 <pre class="ruby"><span class="ruby-identifier">gem</span> <span class="ruby-identifier">install</span> <span class="ruby-identifier">forme</span>
 </pre>
 
-<h1 id="label-Links">Links<span><a href="#label-Links">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Links"><a href="#label-Links">Links</a></h1>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>Demo Site </td><td>
 <p><a target="_top" href="http://forme-demo.jeremyevans.net">forme-demo.jeremyevans.net</a></p>
 </td></tr><tr><td class='label'>RDoc </td><td>
@@ -121,7 +121,7 @@ README.rdoc
 <p><a target="_top" href="https://github.com/jeremyevans/forme/issues">github.com/jeremyevans/forme/issues</a></p>
 </td></tr></tbody></table>
 
-<h1 id="label-Direct+Instantiation">Direct Instantiation<span><a href="#label-Direct+Instantiation">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Direct+Instantiation"><a href="#label-Direct+Instantiation">Direct Instantiation</a></h1>
 
 <p>While not typically done, you can instantiate <a href="../classes/Forme/Form.html"><code>Forme::Form</code></a> objects directly and use them:</p>
 
@@ -144,7 +144,7 @@ README.rdoc
 <span class="ruby-identifier">f</span>.<span class="ruby-identifier">input</span>(<span class="ruby-value">:first</span>) <span class="ruby-comment"># &#39;&lt;input id=&quot;first&quot; name=&quot;first&quot; type=&quot;text&quot; value=&quot;foo&quot;&gt;&#39;</span>
 </pre>
 
-<h1 id="label-Forme-3A-3AForm+Creation"><a href="../classes/Forme/Form.html"><code>Forme::Form</code></a> Creation<span><a href="#label-Forme-3A-3AForm+Creation">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Forme-3A-3AForm+Creation"><a href="#label-Forme-3A-3AForm+Creation"><a href="../classes/Forme/Form.html"><code>Forme::Form</code></a> Creation</a></h1>
 
 <p><a href="../classes/Forme.html#method-c-form"><code>Forme.form</code></a> takes up to 3 arguments, and yields the <a href="../classes/Forme/Form.html"><code>Forme::Form</code></a> object to the block (if given).  Here are the argument styles that you can use for <a href="../classes/Forme.html#method-c-form"><code>Forme.form</code></a>.</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>No args </td><td>
@@ -198,9 +198,9 @@ README.rdoc
 <span class="ruby-constant">Forme</span><span class="ruby-operator">::</span><span class="ruby-constant">Form</span>.<span class="ruby-identifier">new</span>(<span class="ruby-constant">Album</span>[<span class="ruby-value">1</span>], <span class="ruby-value">values:</span> <span class="ruby-identifier">params</span>)
 </pre>
 
-<h1 id="label-Forme-3A-3AForm+Methods"><a href="../classes/Forme/Form.html"><code>Forme::Form</code></a> Methods<span><a href="#label-Forme-3A-3AForm+Methods">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Forme-3A-3AForm+Methods"><a href="#label-Forme-3A-3AForm+Methods"><a href="../classes/Forme/Form.html"><code>Forme::Form</code></a> Methods</a></h1>
 
-<h2 id="label-form">form<span><a href="#label-form">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-form"><a href="#label-form">form</a></h2>
 
 <p>If you create a Form via Forme::Forme#new, you can use the form method to create a form tag:</p>
 
@@ -210,7 +210,7 @@ README.rdoc
 
 <p>This is what <a href="../classes/Forme.html#method-c-form"><code>Forme.form</code></a> uses internally to create the +&lt;form&gt;+ tag</p>
 
-<h2 id="label-input">input<span><a href="#label-input">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-input"><a href="#label-input">input</a></h2>
 
 <p>This adds an input to the form.  If the form has an associated object, and that object responds to <code>forme_input</code>, calls forme_input with the argument and options:</p>
 
@@ -238,7 +238,7 @@ README.rdoc
 
 <p>The second argument is an options hash.  See below for the supported input types and options.</p>
 
-<h2 id="label-tag">tag<span><a href="#label-tag">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-tag"><a href="#label-tag">tag</a></h2>
 
 <p>This adds a tag to the form.  If a block is given, yields to the block, and tags and inputs inside the block are placed inside the tag. The first argument is the type of tag to create, and the second argument if given should be a hash of tag attributes. This allows you to nest inputs inside tags:</p>
 
@@ -257,7 +257,7 @@ README.rdoc
   &lt;/span&gt;
 &lt;/form&gt;</pre>
 
-<h2 id="label-inputs">inputs<span><a href="#label-inputs">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-inputs"><a href="#label-inputs">inputs</a></h2>
 
 <p>This wraps multiple inputs in a tag (it uses the <code>:inputs_wrapper</code> transformer discussed below, so it uses a <code>fieldset</code> by default). You can give the inputs to add as an enumerable argument:</p>
 
@@ -275,12 +275,12 @@ README.rdoc
 <span class="ruby-keyword">end</span>
 </pre>
 
-<p>Any options given are passed to the <code>inputs_wrapper</code> (so you can use options such as <code>:legend</code> to set a legend for the fieldset), and also to the <code>with_opts</code> method (so you can use options such as <code>:wrapper</code> to modify the default wrapper transformer for inputs inside the block). There is also one option specific to the inputs method:</p>
+<p>Any options given are passed to the <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> (so you can use options such as <code>:legend</code> to set a legend for the fieldset), and also to the <code>with_opts</code> method (so you can use options such as <code>:wrapper</code> to modify the default wrapper transformer for inputs inside the block). There is also one option specific to the inputs method:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:nested_inputs_wrapper </td><td>
-<p>Sets the default inputs_wrapper to use for calls to inputs inside the block.  The reason for this option is that <code>:inputs_wrapper</code> option affects the current call to inputs, so if you want to use a different inputs_wrapper for nested calls, you need this option.</p>
+<p>Sets the default <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> to use for calls to inputs inside the block.  The reason for this option is that <code>:inputs_wrapper</code> option affects the current call to inputs, so if you want to use a different <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> for nested calls, you need this option.</p>
 </td></tr></tbody></table>
 
-<h2 id="label-button">button<span><a href="#label-button">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-button"><a href="#label-button">button</a></h2>
 
 <p>This adds a submit input to the form:</p>
 
@@ -300,7 +300,7 @@ README.rdoc
 <span class="ruby-comment"># &lt;input class=&quot;btn&quot; type=&quot;submit&quot; value=&quot;Search&quot;&gt;</span>
 </pre>
 
-<h2 id="label-with_opts">with_opts<span><a href="#label-with_opts">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-with_opts"><a href="#label-with_opts">with_opts</a></h2>
 
 <p>This requires a block, and modifies the <a href="../classes/Forme/Form.html"><code>Forme::Form</code></a>‘s options inside the block, restoring the options when the block returns:</p>
 
@@ -315,7 +315,7 @@ README.rdoc
 
 <p>This supports most options you can provide to <a href="../classes/Forme/Form.html"><code>Forme::Form</code></a>, but not all.</p>
 
-<h2 id="label-with_obj">with_obj<span><a href="#label-with_obj">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-with_obj"><a href="#label-with_obj">with_obj</a></h2>
 
 <p>This uses <code>with_opts</code> to change the <a href="../classes/Forme/Form.html"><code>Forme::Form</code></a> object temporarily. It yields the object to the block, and also supports appending to the existing namespaces:</p>
 
@@ -329,7 +329,7 @@ README.rdoc
 <span class="ruby-keyword">end</span>
 </pre>
 
-<h2 id="label-each_obj">each_obj<span><a href="#label-each_obj">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-each_obj"><a href="#label-each_obj">each_obj</a></h2>
 
 <p>This allows you to provide an object-yielding enumerable. <code>each_object</code> will call <code>with_obj</code> with each object in the enumerable.  It yields each object as well as the index of the object in the enumerable, and includes the index in the namespace:</p>
 
@@ -343,7 +343,7 @@ README.rdoc
 <span class="ruby-keyword">end</span>
 </pre>
 
-<h1 id="label-Sequel+Support"><a href="../classes/Sequel.html"><code>Sequel</code></a> Support<span><a href="#label-Sequel+Support">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Sequel+Support"><a href="#label-Sequel+Support"><a href="../classes/Sequel.html"><code>Sequel</code></a> Support</a></h1>
 
 <p><a href="../classes/Forme.html"><code>Forme</code></a> ships with a <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin (use <code>Sequel::Model.plugin :forme</code> to enable), that makes Sequel::Model instances support the <code>forme_config</code> and <code>forme_input</code> methods and return customized inputs. An additional instance method, <code>forme_namespace</code> can optionally be defined to customize how model classnames are transformed into form classes and input IDs and names. This can be useful if your Sequel::Model classes are nested under a parent namespace. The default namespace uses Sequel::Model#underscore.</p>
 
@@ -358,11 +358,11 @@ README.rdoc
 
 <p>The <a href="../classes/Sequel.html"><code>Sequel</code></a> :forme plugin also integerates with Sequel’s validation reflection support that comes with the <a href="../classes/Sequel.html"><code>Sequel</code></a> validation_class_methods plugin.  It will add <code>pattern</code> and <code>maxlength</code> attributes based on the format, numericality, and length validations.</p>
 
-<h2 id="label-Specialized+input+options+for+specific+column+types">Specialized input options for specific column types<span><a href="#label-Specialized+input+options+for+specific+column+types">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-Specialized+input+options+for+specific+column+types"><a href="#label-Specialized+input+options+for+specific+column+types">Specialized input options for specific column types</a></h2>
 
 <p>In addition to the default <a href="../classes/Forme.html"><code>Forme</code></a> options, the <a href="../classes/Sequel.html"><code>Sequel</code></a> support includes, for specific column types, these additional options to the input method:</p>
 
-<h3 id="label-boolean">boolean<span><a href="#label-boolean">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-boolean"><a href="#label-boolean">boolean</a></h3>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:as </td><td>
 <p>Can be set to :select, :radio, or :checkbox.  :select will use a select input with three options, a blank option, a true option, and a false option.  :radio will use two radio inputs, one for true and one for false.  :checkbox will use a single checkbox input. By default, uses :select if NULL values are allowed and the option is not required, and :checkbox otherwise.</p>
 </td></tr><tr><td class='label'>:false_label </td><td>
@@ -375,12 +375,12 @@ README.rdoc
 <p>The value to use for the true input, ‘t’ by default.</p>
 </td></tr></tbody></table>
 
-<h3 id="label-string">string<span><a href="#label-string">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-string"><a href="#label-string">string</a></h3>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:as </td><td>
 <p>Can be set to :textarea to use a textarea input. You can use the usual attributes hash or a stylesheet to control the size of the textarea.</p>
 </td></tr></tbody></table>
 
-<h2 id="label-associations">associations<span><a href="#label-associations">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-associations"><a href="#label-associations">associations</a></h2>
 
 <p>The <a href="../classes/Sequel.html"><code>Sequel</code></a> support also handles associations, allowing you to change which objects are associated to the current object.</p>
 
@@ -422,7 +422,7 @@ README.rdoc
 <p>If a String or Symbol, treats it as a method name and calls it on each object returned by the dataset to get the text to use for the option. If not given, tries the following method names in order: :forme_name, :name, :title, :number. If given and not a String or Symbol, a callable object is assumed, and the value is called with each object and should return the text to use for the option.</p>
 </td></tr></tbody></table>
 
-<h2 id="label-subform">subform<span><a href="#label-subform">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-subform"><a href="#label-subform">subform</a></h2>
 
 <p>The <a href="../classes/Sequel.html"><code>Sequel</code></a> support includes a method called subform, which can handle nested_attributes:</p>
 
@@ -483,7 +483,7 @@ README.rdoc
 <p>Skip adding a hidden primary key field for existing objects.</p>
 </td></tr></tbody></table>
 
-<h2 id="label-Handling+form+submissions">Handling form submissions<span><a href="#label-Handling+form+submissions">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-Handling+form+submissions"><a href="#label-Handling+form+submissions">Handling form submissions</a></h2>
 
 <p>The <a href="../classes/Sequel.html"><code>Sequel</code></a> forme plugin only handles creating the forms, it does not handle processing input submitted via forms.  For a form such as:</p>
 
@@ -526,9 +526,9 @@ README.rdoc
 
 <p>As you can see, you basically need to recreate the conditionals used when creating the form, so that that the processing of the form submission handles only the inputs that were displayed on the form.</p>
 
-<h3 id="label-Sequel+forme_set+plugin"><a href="../classes/Sequel.html"><code>Sequel</code></a> forme_set plugin<span><a href="#label-Sequel+forme_set+plugin">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-Sequel+forme_set+plugin"><a href="#label-Sequel+forme_set+plugin"><a href="../classes/Sequel.html"><code>Sequel</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin</a></h3>
 
-<p>The <a href="../classes/Sequel.html"><code>Sequel</code></a> forme_set plugin is designed to make handling form submissions easier.  What it does is record the form fields that are used on the object, and then it uses those fields to handle input submitted for the object.  For example:</p>
+<p>The <a href="../classes/Sequel.html"><code>Sequel</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin is designed to make handling form submissions easier.  What it does is record the form fields that are used on the object, and then it uses those fields to handle input submitted for the object.  For example:</p>
 
 <pre class="ruby"><span class="ruby-identifier">album</span> = <span class="ruby-constant">Album</span>[<span class="ruby-value">1</span>]
 <span class="ruby-constant">Forme</span>.<span class="ruby-identifier">form</span>(<span class="ruby-identifier">album</span>, <span class="ruby-value">:action</span><span class="ruby-operator">=&gt;</span><span class="ruby-string">&#39;/foo&#39;</span>) <span class="ruby-keyword">do</span> <span class="ruby-operator">|</span><span class="ruby-identifier">f</span><span class="ruby-operator">|</span>
@@ -538,18 +538,18 @@ README.rdoc
 <span class="ruby-identifier">album</span>.<span class="ruby-identifier">forme_set</span>(<span class="ruby-identifier">params</span>[<span class="ruby-string">&#39;album&#39;</span>])
 </pre>
 
-<p>If the album has been released, and the form would display the name and copies_sold inputs, then forme_set will accept input for both.  If the album has not been released, the form will only display the name input, so forme_set will only accept the name input.</p>
+<p>If the album has been released, and the form would display the name and copies_sold inputs, then <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> will accept input for both.  If the album has not been released, the form will only display the name input, so <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> will only accept the name input.</p>
 
-<p>So forme_set offers two advantages over using set_fields:</p>
+<p>So <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> offers two advantages over using set_fields:</p>
 <ol><li>
 <p>DRYs up code as you don’t have to specify the names twice</p>
 </li><li>
 <p>Simplifies complex form submissions by eliminating duplication of conditionals</p>
 </li></ol>
 
-<h4 id="label-Validations">Validations<span><a href="#label-Validations">&para;</a> <a href="#top">&uarr;</a></span></h4>
+<h4 id="label-Validations"><a href="#label-Validations">Validations</a></h4>
 
-<p>forme_set offers one additional advantage over using set_fields.  When dealing with associations, set_fields does not check that the value submitted for an input matches one of the available options displayed on the form.  For example, if you have a form such as:</p>
+<p><a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> offers one additional advantage over using set_fields.  When dealing with associations, set_fields does not check that the value submitted for an input matches one of the available options displayed on the form.  For example, if you have a form such as:</p>
 
 <pre class="ruby"><span class="ruby-constant">Forme</span>.<span class="ruby-identifier">form</span>(<span class="ruby-identifier">album</span>, <span class="ruby-value">:action</span><span class="ruby-operator">=&gt;</span><span class="ruby-string">&#39;/foo&#39;</span>) <span class="ruby-keyword">do</span> <span class="ruby-operator">|</span><span class="ruby-identifier">f</span><span class="ruby-operator">|</span>
   <span class="ruby-identifier">f</span>.<span class="ruby-identifier">input</span> <span class="ruby-value">:name</span>
@@ -562,11 +562,11 @@ README.rdoc
 <pre class="ruby"><span class="ruby-identifier">album</span>.<span class="ruby-identifier">set_fields</span>(<span class="ruby-identifier">params</span>[<span class="ruby-string">&#39;album&#39;</span>], <span class="ruby-node">%w&#39;name artist_id&#39;</span>)
 </pre>
 
-<p>Then a malicious user can submit an artist_id for an artist whose name is not greater than ‘M’, and the value will be set.  In addition to setting values, forme_set also adds validations that the submitted values for associated objects match one of the options displayed on the form, which can increase security.</p>
+<p>Then a malicious user can submit an artist_id for an artist whose name is not greater than ‘M’, and the value will be set.  In addition to setting values, <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> also adds validations that the submitted values for associated objects match one of the options displayed on the form, which can increase security.</p>
 
-<h4 id="label-Usage">Usage<span><a href="#label-Usage">&para;</a> <a href="#top">&uarr;</a></span></h4>
+<h4 id="label-Usage"><a href="#label-Usage">Usage</a></h4>
 
-<p>Because forme_set relies on creating form inputs using the same model instance that will be used for accepting input, using it often requires some code rearranging.  If you are storing <a href="../classes/Forme/Form.html"><code>Forme::Form</code></a> objects and later using them on forms, it is fairly simple to move the <a href="../classes/Forme.html"><code>Forme::Forme</code></a> object creation to a method, that you can call both in the initial display and when processing the input:</p>
+<p>Because <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> relies on creating form inputs using the same model instance that will be used for accepting input, using it often requires some code rearranging.  If you are storing <a href="../classes/Forme/Form.html"><code>Forme::Form</code></a> objects and later using them on forms, it is fairly simple to move the <a href="../classes/Forme.html"><code>Forme::Forme</code></a> object creation to a method, that you can call both in the initial display and when processing the input:</p>
 
 <pre class="ruby"><span class="ruby-keyword">def</span> <span class="ruby-identifier ruby-title">album_form</span>(<span class="ruby-identifier">album</span>)
   <span class="ruby-constant">Forme</span>.<span class="ruby-identifier">form</span>(<span class="ruby-identifier">album</span>, <span class="ruby-value">:action</span><span class="ruby-operator">=&gt;</span><span class="ruby-string">&#39;/foo&#39;</span>) <span class="ruby-keyword">do</span> <span class="ruby-operator">|</span><span class="ruby-identifier">f</span><span class="ruby-operator">|</span>
@@ -594,26 +594,26 @@ README.rdoc
 <span class="ruby-ivar">@album</span>.<span class="ruby-identifier">forme_set</span>(<span class="ruby-identifier">params</span>[<span class="ruby-string">&#39;album&#39;</span>])
 </pre>
 
-<h4 id="label-Caveats">Caveats<span><a href="#label-Caveats">&para;</a> <a href="#top">&uarr;</a></span></h4>
+<h4 id="label-Caveats"><a href="#label-Caveats">Caveats</a></h4>
 
-<p>forme_set is not perfect, there are ways to use <a href="../classes/Forme.html"><code>Forme</code></a> that forme_set will not handle correctly.  First, forme_set only works with forms that use model objects, and doesn’t handle inputs where the <code>:obj</code> option is provided to change the input. Additionally, forme_set does not currently handle subform/nested_attributes.</p>
+<p><a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> is not perfect, there are ways to use <a href="../classes/Forme.html"><code>Forme</code></a> that <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> will not handle correctly.  First, <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> only works with forms that use model objects, and doesn’t handle inputs where the <code>:obj</code> option is provided to change the input. Additionally, <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> does not currently handle subform/nested_attributes.</p>
 
-<p>In cases where forme_set does not handle things correctly, you can use <code>forme_parse</code>, which will return metadata that <code>forme_set</code> uses (<code>forme_set</code> calls <code>forme_parse</code> internally).  <code>forme_parse</code> returns a hash with the following keys:</p>
+<p>In cases where <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> does not handle things correctly, you can use <code>forme_parse</code>, which will return metadata that <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> uses (<a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> calls <code>forme_parse</code> internally).  <code>forme_parse</code> returns a hash with the following keys:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:values </td><td>
 <p>A hash of values that can be used to update the model, suitable for passing to Sequel::Model#set.</p>
 </td></tr><tr><td class='label'>:validations </td><td>
 <p>A hash of values suitable for merging into forme_validations. Used to check that the submitted values for associated objects match one of the options for the input in the form.</p>
 </td></tr></tbody></table>
 
-<p>It is possible to use <code>forme_set</code> for the forms it can handle, and use <code>forme_parse</code> and <code>set_fields</code> for other forms.</p>
+<p>It is possible to use <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> for the forms it can handle, and use <code>forme_parse</code> and <code>set_fields</code> for other forms.</p>
 
-<h3 id="label-Roda+forme_set+plugin"><a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin<span><a href="#label-Roda+forme_set+plugin">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-Roda+forme_set+plugin"><a href="#label-Roda+forme_set+plugin"><a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin</a></h3>
 
-<p>The <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin builds on the <a href="../classes/Sequel.html"><code>Sequel</code></a> forme_set plugin and is designed to make handling form submissions even easier. This plugin adds a hidden form input to store which fields were used to build the form, as well as some other metadata.  It adds another hidden form input with an HMAC, so that on submission, if the HMAC matches, you can be sure that an attacker didn’t add extra fields.</p>
+<p>The <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin builds on the <a href="../classes/Sequel.html"><code>Sequel</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin and is designed to make handling form submissions even easier. This plugin adds a hidden form input to store which fields were used to build the form, as well as some other metadata.  It adds another hidden form input with an HMAC, so that on submission, if the HMAC matches, you can be sure that an attacker didn’t add extra fields.</p>
 
-<p>There are a couple advantages to this plugin over using just the <a href="../classes/Sequel.html"><code>Sequel</code></a> forme_set plugin. One is that you do not need to record the form fields when processing the submission of a form, since the information you need is included in the form submission. Another is that calling the <code>forme_set</code> method is simpler, since it can determine the necessary parameters.</p>
+<p>There are a couple advantages to this plugin over using just the <a href="../classes/Sequel.html"><code>Sequel</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin. One is that you do not need to record the form fields when processing the submission of a form, since the information you need is included in the form submission. Another is that calling the <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> method is simpler, since it can determine the necessary parameters.</p>
 
-<p>While you need code like this when using just the <a href="../classes/Sequel.html"><code>Sequel</code></a> forme_set plugin:</p>
+<p>While you need code like this when using just the <a href="../classes/Sequel.html"><code>Sequel</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin:</p>
 
 <pre class="ruby"><span class="ruby-identifier">album</span> = <span class="ruby-constant">Album</span>[<span class="ruby-value">1</span>]
 <span class="ruby-constant">Forme</span>.<span class="ruby-identifier">form</span>(<span class="ruby-identifier">album</span>, <span class="ruby-value">:action</span><span class="ruby-operator">=&gt;</span><span class="ruby-string">&#39;/foo&#39;</span>) <span class="ruby-keyword">do</span> <span class="ruby-operator">|</span><span class="ruby-identifier">f</span><span class="ruby-operator">|</span>
@@ -623,19 +623,19 @@ README.rdoc
 <span class="ruby-identifier">album</span>.<span class="ruby-identifier">forme_set</span>(<span class="ruby-identifier">params</span>[<span class="ruby-string">&#39;album&#39;</span>])
 </pre>
 
-<p>when you also use the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin, you can simplify it to:</p>
+<p>when you also use the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin, you can simplify it to:</p>
 
 <pre class="ruby"><span class="ruby-identifier">album</span> = <span class="ruby-constant">Album</span>[<span class="ruby-value">1</span>]
 <span class="ruby-identifier">forme_set</span>(<span class="ruby-identifier">album</span>)
 </pre>
 
-<h4 id="label-Validations">Validations<span><a href="#label-Validations">&para;</a> <a href="#top">&uarr;</a></span></h4>
+<h4 id="label-Validations"><a href="#label-Validations">Validations</a></h4>
 
-<p>The <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin supports and uses the same validations as the <a href="../classes/Sequel.html"><code>Sequel</code></a> forme_set plugin.  However, the <a href="../classes/Roda.html"><code>Roda</code></a> plugin is more accurate because it uses the options that were present on the form when it was originally built, instead of the options that would be present on the form when the form was submitted.  However, note that that can be a negative if you are dynamically adding values to both the database and the form between when the form was built and when it was submitted.</p>
+<p>The <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin supports and uses the same validations as the <a href="../classes/Sequel.html"><code>Sequel</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin.  However, the <a href="../classes/Roda.html"><code>Roda</code></a> plugin is more accurate because it uses the options that were present on the form when it was originally built, instead of the options that would be present on the form when the form was submitted.  However, note that that can be a negative if you are dynamically adding values to both the database and the form between when the form was built and when it was submitted.</p>
 
-<h4 id="label-Usage">Usage<span><a href="#label-Usage">&para;</a> <a href="#top">&uarr;</a></span></h4>
+<h4 id="label-Usage"><a href="#label-Usage">Usage</a></h4>
 
-<p>Because the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin includes the metadata needed to process the form in form submissions, you don’t need to rearrange code to use it, or rerender templates. You can do:</p>
+<p>Because the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin includes the metadata needed to process the form in form submissions, you don’t need to rearrange code to use it, or rerender templates. You can do:</p>
 
 <pre class="ruby"><span class="ruby-identifier">album</span> = <span class="ruby-constant">Album</span>[<span class="ruby-value">1</span>]
 <span class="ruby-identifier">forme_set</span>(<span class="ruby-identifier">album</span>)
@@ -643,7 +643,7 @@ README.rdoc
 
 <p>And the method will update the <code>album</code> object using the appropriate form values.</p>
 
-<p>Note that using the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin requires you set a secret for the HMAC.  It is important that you keep this value secret, because if an attacker has access to this, they would be able to set arbitrary attributes for model objects.  In your <a href="../classes/Roda.html"><code>Roda</code></a> class, you can load the plugin via:</p>
+<p>Note that using the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin requires you set a secret for the HMAC.  It is important that you keep this value secret, because if an attacker has access to this, they would be able to set arbitrary attributes for model objects.  In your <a href="../classes/Roda.html"><code>Roda</code></a> class, you can load the plugin via:</p>
 
 <pre class="ruby"><span class="ruby-identifier">plugin</span> <span class="ruby-value">:forme_set</span>, <span class="ruby-value">:secret</span> <span class="ruby-operator">=&gt;</span> <span class="ruby-constant">ENV</span>[<span class="ruby-string">&quot;APP_FORME_HMAC_SECRET&quot;</span>]
 </pre>
@@ -655,11 +655,11 @@ README.rdoc
 <span class="ruby-keyword">end</span>
 </pre>
 
-<p>The block arguments will be a symbol for the type of error (:missing_data, :missing_hmac, :hmac_mismatch, :csrf_mismatch, or :missing_namespace) and the object passed to <code>forme_set</code>. This block should raise or halt.  If it does not, the default behavior of raising an exception will be taken.</p>
+<p>The block arguments will be a symbol for the type of error (:missing_data, :missing_hmac, :hmac_mismatch, :csrf_mismatch, or :missing_namespace) and the object passed to <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a>. This block should raise or halt.  If it does not, the default behavior of raising an exception will be taken.</p>
 
-<h3 id="label-Form+Versions">Form Versions<span><a href="#label-Form+Versions">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-Form+Versions"><a href="#label-Form+Versions">Form Versions</a></h3>
 
-<p>The <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin supports form versions.  This allows you to gracefully handle changes to forms, processing submissions of the form generated before the change (if possible) as well as the processing submissions of the form generated after the change.</p>
+<p>The <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin supports form versions.  This allows you to gracefully handle changes to forms, processing submissions of the form generated before the change (if possible) as well as the processing submissions of the form generated after the change.</p>
 
 <p>For example, maybe you have an existing form with just an input for the name:</p>
 
@@ -676,7 +676,7 @@ README.rdoc
 <span class="ruby-keyword">end</span>
 </pre>
 
-<p>Using the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin, submissions of the old form would only set the name field, it wouldn’t set the copies_sold field, since when the form was created, only the name field was used.</p>
+<p>Using the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin, submissions of the old form would only set the name field, it wouldn’t set the copies_sold field, since when the form was created, only the name field was used.</p>
 
 <p>You can handle this case be versioning the form when making changes to it:</p>
 
@@ -686,7 +686,7 @@ README.rdoc
 <span class="ruby-keyword">end</span>
 </pre>
 
-<p>When you are processing the form submission with forme_set, you pass a block, which will be yielded the version for the form (nil if no version was set):</p>
+<p>When you are processing the form submission with <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a>, you pass a block, which will be yielded the version for the form (nil if no version was set):</p>
 
 <pre class="ruby"><span class="ruby-identifier">forme_set</span>(<span class="ruby-identifier">album</span>) <span class="ruby-keyword">do</span> <span class="ruby-operator">|</span><span class="ruby-identifier">version</span><span class="ruby-operator">|</span>
   <span class="ruby-keyword">if</span> <span class="ruby-identifier">version</span> <span class="ruby-operator">==</span> <span class="ruby-keyword">nil</span>
@@ -695,7 +695,7 @@ README.rdoc
 <span class="ruby-keyword">end</span>
 </pre>
 
-<p>The block is also yielded the object passed for forme_set, useful if you don’t keep a reference to it:</p>
+<p>The block is also yielded the object passed for <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a>, useful if you don’t keep a reference to it:</p>
 
 <pre class="ruby"><span class="ruby-identifier">album</span> = <span class="ruby-identifier">forme_set</span>(<span class="ruby-constant">Album</span>.<span class="ruby-identifier">new</span>) <span class="ruby-keyword">do</span> <span class="ruby-operator">|</span><span class="ruby-identifier">version</span>, <span class="ruby-identifier">obj</span><span class="ruby-operator">|</span>
   <span class="ruby-keyword">if</span> <span class="ruby-identifier">version</span> <span class="ruby-operator">==</span> <span class="ruby-keyword">nil</span>
@@ -706,47 +706,47 @@ README.rdoc
 
 <p>You only need to support old versions of the form for as long as their could be active sessions that could use the old versions of the form.  As long you as are expiring sessions to prevent session fixation, you can remove the version handling after the expiration period has passed since the change to the form was made.</p>
 
-<p>Note that this issue with handling changes to forms is not specific to the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin, it affects pretty much all form submissions.  The <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin just makes this issue easier to handle.</p>
+<p>Note that this issue with handling changes to forms is not specific to the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin, it affects pretty much all form submissions.  The <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin just makes this issue easier to handle.</p>
 
-<h4 id="label-Caveats">Caveats<span><a href="#label-Caveats">&para;</a> <a href="#top">&uarr;</a></span></h4>
+<h4 id="label-Caveats"><a href="#label-Caveats">Caveats</a></h4>
 
-<p>The <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin has basically the same caveats as <a href="../classes/Sequel.html"><code>Sequel</code></a> forme_set plugin. Additionally, it has a couple other restrictions that the <a href="../classes/Sequel.html"><code>Sequel</code></a> forme_set plugin does not have.</p>
+<p>The <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin has basically the same caveats as <a href="../classes/Sequel.html"><code>Sequel</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin. Additionally, it has a couple other restrictions that the <a href="../classes/Sequel.html"><code>Sequel</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin does not have.</p>
 
-<p>First, the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin only handles a single object in forms, which must be provided when creating the form.  It does not handle multiple objects in the same form, and ignores any fields set for an object different from the one passed when creating the form.  You can use the <a href="../classes/Sequel.html"><code>Sequel</code></a> forme_set plugin to handle form submissions involving multiple objects, or for the objects that were not passed when creating the form.</p>
+<p>First, the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin only handles a single object in forms, which must be provided when creating the form.  It does not handle multiple objects in the same form, and ignores any fields set for an object different from the one passed when creating the form.  You can use the <a href="../classes/Sequel.html"><code>Sequel</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin to handle form submissions involving multiple objects, or for the objects that were not passed when creating the form.</p>
 
-<p>Second, the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin does not handle cases where the field values are placed outside the form’s default namespace.  The <a href="../classes/Sequel.html"><code>Sequel</code></a> forme_set plugin can handle those issues, as long as all values are in the same namespace, since the <a href="../classes/Sequel.html"><code>Sequel</code></a> forme_set plugin requires you pass in the specific hash to use (the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin uses the form’s namespace information and the submitted parameters to determine the hash to use).</p>
+<p>Second, the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin does not handle cases where the field values are placed outside the form’s default namespace.  The <a href="../classes/Sequel.html"><code>Sequel</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin can handle those issues, as long as all values are in the same namespace, since the <a href="../classes/Sequel.html"><code>Sequel</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin requires you pass in the specific hash to use (the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin uses the form’s namespace information and the submitted parameters to determine the hash to use).</p>
 
-<p>In cases where the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set does not handle things correctly, you can use forme_parse, which will return metadata in the same format as the <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin forme_parse method, with the addition of a <code>:form_version</code> key in the hash for the form version.</p>
+<p>In cases where the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> does not handle things correctly, you can use forme_parse, which will return metadata in the same format as the <a href="../classes/Sequel.html"><code>Sequel</code></a> plugin forme_parse method, with the addition of a <code>:form_version</code> key in the hash for the form version.</p>
 
-<p>It is possible to use the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin for the submissions it can handle, the <a href="../classes/Sequel.html"><code>Sequel</code></a> forme_set plugin for the submissions it can handle, and set other fields manually using the <a href="../classes/Sequel.html"><code>Sequel</code></a> <code>set_fields</code> methods.</p>
+<p>It is possible to use the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin for the submissions it can handle, the <a href="../classes/Sequel.html"><code>Sequel</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin for the submissions it can handle, and set other fields manually using the <a href="../classes/Sequel.html"><code>Sequel</code></a> <code>set_fields</code> methods.</p>
 
-<p>Note that when using the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin with an existing form, you should first enable the <a href="../classes/Roda.html"><code>Roda</code></a> plugin without actually using the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set method.  Do not start using the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set method until all currently valid sessions were established after the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin was enabled.  Otherwise, sessions that access the form before the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin was enabled will not work if they submit the form after the <a href="../classes/Roda.html"><code>Roda</code></a> forme_set plugin is enabled.</p>
+<p>Note that when using the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin with an existing form, you should first enable the <a href="../classes/Roda.html"><code>Roda</code></a> plugin without actually using the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> method.  Do not start using the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> method until all currently valid sessions were established after the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin was enabled.  Otherwise, sessions that access the form before the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin was enabled will not work if they submit the form after the <a href="../classes/Roda.html"><code>Roda</code></a> <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> plugin is enabled.</p>
 
-<h2 id="label-Other+Sequel+Plugins">Other <a href="../classes/Sequel.html"><code>Sequel</code></a> Plugins<span><a href="#label-Other+Sequel+Plugins">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-Other+Sequel+Plugins"><a href="#label-Other+Sequel+Plugins">Other <a href="../classes/Sequel.html"><code>Sequel</code></a> Plugins</a></h2>
 
 <p>In addition to the <a href="../classes/Sequel.html"><code>Sequel</code></a> plugins mentioned above, <a href="../classes/Forme.html"><code>Forme</code></a> also ships with additional <a href="../classes/Sequel.html"><code>Sequel</code></a> plugins:</p>
-<table class="rdoc-list note-list"><tbody><tr><td class='label'>forme_i18n </td><td>
+<table class="rdoc-list note-list"><tbody><tr><td class='label'><a href="lib/sequel/plugins/forme_i18n_rb.html">forme_i18n</a> </td><td>
 <p>Handles translations for labels using i18n.</p>
 </td></tr></tbody></table>
 
-<h1 id="label-Roda+Support"><a href="../classes/Roda.html"><code>Roda</code></a> Support<span><a href="#label-Roda+Support">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Roda+Support"><a href="#label-Roda+Support"><a href="../classes/Roda.html"><code>Roda</code></a> Support</a></h1>
 
 <p><a href="../classes/Forme.html"><code>Forme</code></a> ships with multiple <a href="../classes/Roda.html"><code>Roda</code></a> plugins</p>
 <ul><li>
-<p>forme_set (discussed above)</p>
+<p><a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> (discussed above)</p>
 </li><li>
 <p>forme</p>
 </li><li>
-<p>forme_route_csrf</p>
+<p><a href="lib/roda/plugins/forme_route_csrf_rb.html">forme_route_csrf</a></p>
 </li><li>
-<p>forme_erubi_capture_block</p>
+<p><a href="lib/roda/plugins/forme_erubi_capture_block_rb.html">forme_erubi_capture_block</a></p>
 </li><li>
-<p>forme_erubi_capture</p>
+<p><a href="lib/roda/plugins/forme_erubi_capture_rb.html">forme_erubi_capture</a></p>
 </li></ul>
 
-<h2 id="label-forme_route_csrf+and+forme+plugins">forme_route_csrf and forme plugins<span><a href="#label-forme_route_csrf+and+forme+plugins">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-forme_route_csrf+and+forme+plugins"><a href="#label-forme_route_csrf+and+forme+plugins"><a href="lib/roda/plugins/forme_route_csrf_rb.html">forme_route_csrf</a> and forme plugins</a></h2>
 
-<p>For new code, it is recommended to use forme_route_csrf, as that uses Roda’s route_csrf plugin, which supports more secure request-specific CSRF tokens.  In both cases, usage in ERB templates is the same:</p>
+<p>For new code, it is recommended to use <a href="lib/roda/plugins/forme_route_csrf_rb.html">forme_route_csrf</a>, as that uses Roda’s route_csrf plugin, which supports more secure request-specific CSRF tokens.  In both cases, usage in ERB templates is the same:</p>
 
 <pre>&lt;% form(@obj, action: &#39;/foo&#39;) do |f| %&gt;
   &lt;%= f.input(:field) %&gt;
@@ -755,7 +755,7 @@ README.rdoc
   &lt;% end %&gt;
 &lt;% end %&gt;</pre>
 
-<p>The forme_route_csrf plugin’s <code>form</code> method supports the following options in addition to the default <a href="../classes/Forme.html#method-c-form"><code>Forme.form</code></a> options:</p>
+<p>The <a href="lib/roda/plugins/forme_route_csrf_rb.html">forme_route_csrf</a> plugin’s <code>form</code> method supports the following options in addition to the default <a href="../classes/Forme.html#method-c-form"><code>Forme.form</code></a> options:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:emit </td><td>
 <p>Set to false to not emit implicit tags into template.  This should only be used if you are not modifying the template inside the block.</p>
 </td></tr><tr><td class='label'>:csrf </td><td>
@@ -773,13 +773,13 @@ README.rdoc
   end
 end %&gt;</pre>
 
-<p>This is useful if you are calling some method that calls <code>form</code> with a block, where the resulting entire <a href="../classes/Forme.html"><code>Forme::Forme</code></a> object will be literalized into the template. The form will include the CSRF token and forme_set metadata as appropriate.</p>
+<p>This is useful if you are calling some method that calls <code>form</code> with a block, where the resulting entire <a href="../classes/Forme.html"><code>Forme::Forme</code></a> object will be literalized into the template. The form will include the CSRF token and <a href="lib/roda/plugins/forme_set_rb.html">forme_set</a> metadata as appropriate.</p>
 
 <p>The forme plugin does not require any csrf plugin, but will transparently use Rack::Csrf if it is available. If Rack::Csrf is available a CSRF tag if the form’s method is <code>POST</code>, with no configuration ability.</p>
 
-<h2 id="label-forme_erubi_capture_block+plugin">forme_erubi_capture_block plugin<span><a href="#label-forme_erubi_capture_block+plugin">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-forme_erubi_capture_block+plugin"><a href="#label-forme_erubi_capture_block+plugin"><a href="lib/roda/plugins/forme_erubi_capture_block_rb.html">forme_erubi_capture_block</a> plugin</a></h2>
 
-<p>The forme_erubi_capture_block plugin builds on the forme_route_csrf plugin, but it supports the erubi/capture_block engine, which allows this syntax:</p>
+<p>The <a href="lib/roda/plugins/forme_erubi_capture_block_rb.html">forme_erubi_capture_block</a> plugin builds on the <a href="lib/roda/plugins/forme_route_csrf_rb.html">forme_route_csrf</a> plugin, but it supports the erubi/capture_block engine, which allows this syntax:</p>
 
 <pre>&lt;%= form(@obj, :action=&gt;&#39;/foo&#39;) do |f| %&gt;
   &lt;%= f.input(:field) %&gt;
@@ -788,17 +788,17 @@ end %&gt;</pre>
   &lt;% end %&gt;
 &lt;% end %&gt;</pre>
 
-<p>If you use the forme_erubi_capture)block plugin, you need to manually set <a href="../classes/Roda.html"><code>Roda</code></a> to use the erubi/capture_block engine, which you can do via:</p>
+<p>If you use the <a href="lib/roda/plugins/forme_erubi_capture_rb.html">forme_erubi_capture</a>)block plugin, you need to manually set <a href="../classes/Roda.html"><code>Roda</code></a> to use the erubi/capture_block engine, which you can do via:</p>
 
 <pre class="ruby"><span class="ruby-identifier">require</span> <span class="ruby-string">&#39;erubi/capture_block&#39;</span>
 <span class="ruby-identifier">app</span>.<span class="ruby-identifier">plugin</span> <span class="ruby-value">:render</span>, <span class="ruby-value">:engine_opts</span><span class="ruby-operator">=&gt;</span>{<span class="ruby-string">&#39;erb&#39;</span><span class="ruby-operator">=&gt;</span>{<span class="ruby-value">:engine_class</span><span class="ruby-operator">=&gt;</span><span class="ruby-constant">Erubi</span><span class="ruby-operator">::</span><span class="ruby-constant">CaptureBlockEngine</span>}}
 </pre>
 
-<p>The forme_erubi_capture plugin requires Erubi 1.13.0+.</p>
+<p>The <a href="lib/roda/plugins/forme_erubi_capture_rb.html">forme_erubi_capture</a> plugin requires Erubi 1.13.0+.</p>
 
-<h2 id="label-forme_erubi_capture+plugin">forme_erubi_capture plugin<span><a href="#label-forme_erubi_capture+plugin">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-forme_erubi_capture+plugin"><a href="#label-forme_erubi_capture+plugin"><a href="lib/roda/plugins/forme_erubi_capture_rb.html">forme_erubi_capture</a> plugin</a></h2>
 
-<p>The forme_erubi_capture plugin builds on the forme_route_csrf plugin, but it supports the erubi/capture_end engine, which allows this syntax:</p>
+<p>The <a href="lib/roda/plugins/forme_erubi_capture_rb.html">forme_erubi_capture</a> plugin builds on the <a href="lib/roda/plugins/forme_route_csrf_rb.html">forme_route_csrf</a> plugin, but it supports the erubi/capture_end engine, which allows this syntax:</p>
 
 <pre>&lt;%|= form(@obj, :action=&gt;&#39;/foo&#39;) do |f| %&gt;
   &lt;%= f.input(:field) %&gt;
@@ -807,15 +807,15 @@ end %&gt;</pre>
   &lt;%| end %&gt;
 &lt;%| end %&gt;</pre>
 
-<p>If you use the forme_erubi_capture plugin, you need to manually set <a href="../classes/Roda.html"><code>Roda</code></a> to use the erubi/capture_end engine, which you can do via:</p>
+<p>If you use the <a href="lib/roda/plugins/forme_erubi_capture_rb.html">forme_erubi_capture</a> plugin, you need to manually set <a href="../classes/Roda.html"><code>Roda</code></a> to use the erubi/capture_end engine, which you can do via:</p>
 
 <pre class="ruby"><span class="ruby-identifier">require</span> <span class="ruby-string">&#39;erubi/capture_end&#39;</span>
 <span class="ruby-identifier">app</span>.<span class="ruby-identifier">plugin</span> <span class="ruby-value">:render</span>, <span class="ruby-value">:engine_opts</span><span class="ruby-operator">=&gt;</span>{<span class="ruby-string">&#39;erb&#39;</span><span class="ruby-operator">=&gt;</span>{<span class="ruby-value">:engine_class</span><span class="ruby-operator">=&gt;</span><span class="ruby-constant">Erubi</span><span class="ruby-operator">::</span><span class="ruby-constant">CaptureEndEngine</span>}}
 </pre>
 
-<p>The forme_erubi_capture plugin requires <a href="../classes/Roda.html"><code>Roda</code></a> 3.50.0+.</p>
+<p>The <a href="lib/roda/plugins/forme_erubi_capture_rb.html">forme_erubi_capture</a> plugin requires <a href="../classes/Roda.html"><code>Roda</code></a> 3.50.0+.</p>
 
-<h1 id="label-Sinatra+Support">Sinatra Support<span><a href="#label-Sinatra+Support">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Sinatra+Support"><a href="#label-Sinatra+Support">Sinatra Support</a></h1>
 
 <p><a href="../classes/Forme.html"><code>Forme</code></a> ships with a Sinatra extension that you can get by <code>require &quot;forme/erb&quot;</code> and using <code>including Forme::ERB::Helper</code>.  This is tested to support ERB templates in Sinatra. It allows you to use the following API in your erb templates:</p>
 
@@ -828,7 +828,7 @@ end %&gt;</pre>
 
 <p>In order to this to work transparently, the ERB outvar needs to be <code>@_out_buf</code> (this is the default in Sinatra).  The Sinatra extension also supports the <code>emit: false</code> option to not directly modify the related template (see example in the <a href="../classes/Roda.html"><code>Roda</code></a> section for usage).</p>
 
-<h1 id="label-Rails+Support">Rails Support<span><a href="#label-Rails+Support">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Rails+Support"><a href="#label-Rails+Support">Rails Support</a></h1>
 
 <p><a href="../classes/Forme.html"><code>Forme</code></a> ships with a Rails extension that you can get by <code>require &quot;forme/rails&quot;</code> and using <code>helper Forme::Rails::ERB</code> in your controller.  If allows you to use the following API in your Rails forms:</p>
 
@@ -841,11 +841,11 @@ end %&gt;</pre>
 
 <p>This has been tested on Rails 3.2-7.0.</p>
 
-<h1 id="label-Input+Types+and+Options">Input Types and Options<span><a href="#label-Input+Types+and+Options">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Input+Types+and+Options"><a href="#label-Input+Types+and+Options">Input Types and Options</a></h1>
 
 <p>These are the types and options supported by <a href="../classes/Forme/Input.html"><code>Forme::Input</code></a> objects, usually created via <a href="../classes/Forme/Form.html#method-i-input"><code>Forme::Form#input</code></a>:</p>
 
-<h2 id="label-General+Options">General Options<span><a href="#label-General+Options">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-General+Options"><a href="#label-General+Options">General Options</a></h2>
 
 <p>These options are supported by all of the input types:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:attr </td><td>
@@ -861,9 +861,9 @@ end %&gt;</pre>
 </td></tr><tr><td class='label'>:disabled </td><td>
 <p>Set the disabled attribute if true</p>
 </td></tr><tr><td class='label'>:error </td><td>
-<p>Set an error message, invoking the error_handler</p>
+<p>Set an error message, invoking the <a href="lib/forme/transformers/error_handler_rb.html">error_handler</a></p>
 </td></tr><tr><td class='label'>:error_handler </td><td>
-<p>Set a custom error_handler, overriding the form’s default</p>
+<p>Set a custom <a href="lib/forme/transformers/error_handler_rb.html">error_handler</a>, overriding the form’s default</p>
 </td></tr><tr><td class='label'>:help </td><td>
 <p>Set help text to use, invoking the helper</p>
 </td></tr><tr><td class='label'>:helper </td><td>
@@ -892,9 +892,9 @@ end %&gt;</pre>
 <p>Set a custom wrapper, overriding the form’s default</p>
 </td></tr></tbody></table>
 
-<h2 id="label-Input+Type-Specific+Options">Input Type-Specific Options<span><a href="#label-Input+Type-Specific+Options">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-Input+Type-Specific+Options"><a href="#label-Input+Type-Specific+Options">Input Type-Specific Options</a></h2>
 
-<h3 id="label-3Acheckbox">:checkbox<span><a href="#label-3Acheckbox">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-3Acheckbox"><a href="#label-3Acheckbox">:checkbox</a></h3>
 
 <p>Creates an input tag with type checkbox, as well as a hidden input tag. Options:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:checked </td><td>
@@ -905,14 +905,14 @@ end %&gt;</pre>
 <p>Don’t create a hidden input tag.</p>
 </td></tr></tbody></table>
 
-<h3 id="label-3Aradio">:radio<span><a href="#label-3Aradio">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-3Aradio"><a href="#label-3Aradio">:radio</a></h3>
 
 <p>Creates an input tag with type radio. Options:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:checked </td><td>
 <p>Mark the radio button as checked.</p>
 </td></tr></tbody></table>
 
-<h3 id="label-3Adate+-2F+-3Adatetime">:date / :datetime<span><a href="#label-3Adate+-2F+-3Adatetime">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-3Adate+-2F+-3Adatetime"><a href="#label-3Adate+-2F+-3Adatetime">:date / :datetime</a></h3>
 
 <p>By default, creates an input tag with type date or datetime.  With the <code>as: :select</code> option, creates multiple select options. Options:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:as </td><td>
@@ -925,7 +925,7 @@ end %&gt;</pre>
 <p>The options to use for the select boxes.  Should be a hash keyed by the symbol used in order (e.g. <code>{:year=&gt;1970..2020}</code>).  The values can be a number used as both the value and the text of the option or an array with two elements, the first of which is the value for the option and the second of which is the text for the option.</p>
 </td></tr></tbody></table>
 
-<h3 id="label-3Aselect">:select<span><a href="#label-3Aselect">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-3Aselect"><a href="#label-3Aselect">:select</a></h3>
 
 <p>Creates a select tag, containing option tags specified by the :options option.  Options:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:add_blank </td><td>
@@ -952,7 +952,7 @@ end %&gt;</pre>
 <p>If set (and :text_method is set), each entry in the array has this method called on it to get the value of the option.</p>
 </td></tr></tbody></table>
 
-<h3 id="label-3Acheckboxset">:checkboxset<span><a href="#label-3Acheckboxset">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-3Acheckboxset"><a href="#label-3Acheckboxset">:checkboxset</a></h3>
 
 <p>Creates a set of checkbox inputs all using the same name.  Supports the same options as the :select type, except that the :multiple option is assumed to be true.  Also supports the following options:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:tag_wrapper </td><td>
@@ -963,11 +963,11 @@ end %&gt;</pre>
 <p>The attributes to use for labels for individual tags in the set</p>
 </td></tr></tbody></table>
 
-<h3 id="label-3Aradioset">:radioset<span><a href="#label-3Aradioset">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-3Aradioset"><a href="#label-3Aradioset">:radioset</a></h3>
 
 <p>Creates a set of radio buttons all using the same name.  Supports the same options as the :checkboxset type.</p>
 
-<h3 id="label-3Atextarea">:textarea<span><a href="#label-3Atextarea">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-3Atextarea"><a href="#label-3Atextarea">:textarea</a></h3>
 
 <p>Creates a textarea tag.  Options:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:cols </td><td>
@@ -980,7 +980,7 @@ end %&gt;</pre>
 <p>Use the minlength attribute on the tag</p>
 </td></tr></tbody></table>
 
-<h2 id="label-all+others">all others<span><a href="#label-all+others">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-all+others"><a href="#label-all+others">all others</a></h2>
 
 <p>Creates an input tag with the given type. This makes it easy to use inputs such as text and password, as well as newer HTML5 inputs such as number or email. Options:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:size </td><td>
@@ -991,7 +991,7 @@ end %&gt;</pre>
 <p>Use the minlength attribute on the tag</p>
 </td></tr></tbody></table>
 
-<h2 id="label-Form+options">Form options<span><a href="#label-Form+options">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-Form+options"><a href="#label-Form+options">Form options</a></h2>
 
 <p>These are the options supported by <a href="../classes/Forme/Form.html"><code>Forme::Form</code></a> object, mostly used to set the defaults for Inputs created via the form:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:after </td><td>
@@ -1006,7 +1006,7 @@ end %&gt;</pre>
 </td></tr><tr><td class='label'>:errors </td><td>
 <p>A Hash of errors from a previous form submission, used to set default errors for inputs when the inputs use the :key option.</p>
 </td></tr><tr><td class='label'>:error_handler </td><td>
-<p>Sets the default error_handler for the form’s inputs</p>
+<p>Sets the default <a href="lib/forme/transformers/error_handler_rb.html">error_handler</a> for the form’s inputs</p>
 </td></tr><tr><td class='label'>:helper </td><td>
 <p>Sets the default helper for the form’s inputs</p>
 </td></tr><tr><td class='label'>:formatter </td><td>
@@ -1014,7 +1014,7 @@ end %&gt;</pre>
 </td></tr><tr><td class='label'>:input_defaults </td><td>
 <p>Sets the default options for each input type.  This should be a hash with input type keys, where the values are the hash of default options to use for the input type.</p>
 </td></tr><tr><td class='label'>:inputs_wrapper </td><td>
-<p>Sets the default inputs_wrapper for the form</p>
+<p>Sets the default <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> for the form</p>
 </td></tr><tr><td class='label'>:labeler </td><td>
 <p>Sets the default labeler for the form’s inputs</p>
 </td></tr><tr><td class='label'>:namespace </td><td>
@@ -1036,7 +1036,7 @@ end %&gt;</pre>
 <p>A button to add to the form, after yielding to the block.</p>
 </td></tr></tbody></table>
 
-<h1 id="label-Internal+Architecture">Internal Architecture<span><a href="#label-Internal+Architecture">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Internal+Architecture"><a href="#label-Internal+Architecture">Internal Architecture</a></h1>
 
 <p>Internally, <a href="../classes/Forme.html"><code>Forme</code></a> builds an abstract syntax tree of objects that represent the form.  The abstract syntax tree goes through a series of transformations that convert it from high level abstract forms to low level abstract forms and finally to strings.  Here are the main classes used by the library:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'><a href="../classes/Forme/Form.html"><code>Forme::Form</code></a> </td><td>
@@ -1064,7 +1064,7 @@ end %&gt;</pre>
 </td></tr><tr><td class='label'><code>Labeler</code> </td><td>
 <p>If the <a href="../classes/Forme/Input.html"><code>Forme::Input</code></a> instance has a label, takes the formatted output and labels it.</p>
 </td></tr><tr><td class='label'><code>Wrapper</code> </td><td>
-<p>Takes the output of the formatter, labeler, and error_handler transformers, and wraps it in another tag (or just returns it unmodified).</p>
+<p>Takes the output of the formatter, labeler, and <a href="lib/forme/transformers/error_handler_rb.html">error_handler</a> transformers, and wraps it in another tag (or just returns it unmodified).</p>
 </td></tr><tr><td class='label'><code>Serializer</code> </td><td>
 <p>converts a <a href="../classes/Forme/Tag.html"><code>Forme::Tag</code></a> instance into an HTML string.</p>
 </td></tr></tbody></table>
@@ -1095,14 +1095,14 @@ end %&gt;</pre>
 <span class="ruby-keyword">end</span>
 </pre>
 
-<h2 id="label-Transformer+Types">Transformer Types<span><a href="#label-Transformer+Types">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-Transformer+Types"><a href="#label-Transformer+Types">Transformer Types</a></h2>
 
 <p>You can override the type of transform for each form or input using the following options:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'><code>serializer</code> </td><td>
 <p>tags input/tag, returns string</p>
 </td></tr><tr><td class='label'><code>formatter</code> </td><td>
 <p>takes input, returns tag</p>
-</td></tr><tr><td class='label'><code>error_handler</code> </td><td>
+</td></tr><tr><td class='label'><a href="lib/forme/transformers/error_handler_rb.html">error_handler</a> </td><td>
 <p>takes tag and input, returns version of tag with errors noted</p>
 </td></tr><tr><td class='label'><code>helper</code> </td><td>
 <p>takes tag and input, returns version of tag with help added</p>
@@ -1110,19 +1110,19 @@ end %&gt;</pre>
 <p>takes tag and input, returns labeled version of tag</p>
 </td></tr><tr><td class='label'><code>wrapper</code> </td><td>
 <p>takes tag and input, returns wrapped version of tag</p>
-</td></tr><tr><td class='label'><code>inputs_wrapper</code> </td><td>
+</td></tr><tr><td class='label'><a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> </td><td>
 <p>takes form, options hash, and block, wrapping block in a tag</p>
 </td></tr></tbody></table>
 
-<p>The <code>serializer</code> is the base of the transformations.  It turns <code>Tag</code> instances into strings.  If it comes across an <code>Input</code>, it calls the <code>formatter</code> on the <code>Input</code> to turn it into a <code>Tag</code>, and then serializes that <code>Tag</code>.  The <code>formatter</code> first converts the <code>Input</code> to a <code>Tag</code>, and then calls the <code>labeler</code>  if the <code>:label</code> option is set, the <code>error_handler</code> if the <code>:error</code> option is set, and the <code>helper</code> if the <code>:help</code> option is set .  Finally, it calls the <code>wrapper</code> to wrap the resulting tag before returning it.</p>
+<p>The <code>serializer</code> is the base of the transformations.  It turns <code>Tag</code> instances into strings.  If it comes across an <code>Input</code>, it calls the <code>formatter</code> on the <code>Input</code> to turn it into a <code>Tag</code>, and then serializes that <code>Tag</code>.  The <code>formatter</code> first converts the <code>Input</code> to a <code>Tag</code>, and then calls the <code>labeler</code>  if the <code>:label</code> option is set, the <a href="lib/forme/transformers/error_handler_rb.html">error_handler</a> if the <code>:error</code> option is set, and the <code>helper</code> if the <code>:help</code> option is set .  Finally, it calls the <code>wrapper</code> to wrap the resulting tag before returning it.</p>
 
-<p>The <code>inputs_wrapper</code> is called by <a href="../classes/Forme/Form.html#method-i-inputs"><code>Forme::Form#inputs</code></a> and serves to wrap a bunch of related inputs.</p>
+<p>The <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> is called by <a href="../classes/Forme/Form.html#method-i-inputs"><code>Forme::Form#inputs</code></a> and serves to wrap a bunch of related inputs.</p>
 
-<h2 id="label-Built-in+Transformers">Built-in Transformers<span><a href="#label-Built-in+Transformers">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-Built-in+Transformers"><a href="#label-Built-in+Transformers">Built-in Transformers</a></h2>
 
 <p><a href="../classes/Forme.html"><code>Forme</code></a> ships with a bunch of built-in transformers that you can use:</p>
 
-<h3 id="label-serializer"><code>serializer</code><span><a href="#label-serializer">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-serializer"><a href="#label-serializer"><code>serializer</code></a></h3>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:default </td><td>
 <p>returns HTML strings</p>
 </td></tr><tr><td class='label'>:html_usa </td><td>
@@ -1131,7 +1131,7 @@ end %&gt;</pre>
 <p>returns plain text strings</p>
 </td></tr></tbody></table>
 
-<h3 id="label-formatter"><code>formatter</code><span><a href="#label-formatter">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-formatter"><a href="#label-formatter"><code>formatter</code></a></h3>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:default </td><td>
 <p>turns Inputs into Tags</p>
 </td></tr><tr><td class='label'>:disabled </td><td>
@@ -1140,13 +1140,13 @@ end %&gt;</pre>
 <p>uses <code>span</code> tags for most values, good for printable versions of forms</p>
 </td></tr></tbody></table>
 
-<h3 id="label-error_handler"><code>error_handler</code><span><a href="#label-error_handler">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-error_handler"><a href="#label-error_handler"><a href="lib/forme/transformers/error_handler_rb.html">error_handler</a></a></h3>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:after_legend </td><td>
 <p>designed for usage with :legend labeler, putting error message after legend, adding error for first input in the set</p>
 </td></tr><tr><td class='label'>:default </td><td>
 <p>modifies tag to add an error class and adds a span with the error message</p>
 </td></tr><tr><td class='label'>:set </td><td>
-<p>default error_handler for checkboxset and radioset inputs, that adds an error to the last input in the set</p>
+<p>default <a href="lib/forme/transformers/error_handler_rb.html">error_handler</a> for checkboxset and radioset inputs, that adds an error to the last input in the set</p>
 </td></tr></tbody></table>
 
 <p>This supports the following options:</p>
@@ -1154,7 +1154,7 @@ end %&gt;</pre>
 <p>A hash of attributes to use for the span with the error message</p>
 </td></tr></tbody></table>
 
-<h3 id="label-helper"><code>helper</code><span><a href="#label-helper">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-helper"><a href="#label-helper"><code>helper</code></a></h3>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:default </td><td>
 <p>adds a span with the help text</p>
 </td></tr></tbody></table>
@@ -1164,7 +1164,7 @@ end %&gt;</pre>
 <p>A hash of attributes to use for the span with the help message</p>
 </td></tr></tbody></table>
 
-<h3 id="label-labeler"><code>labeler</code><span><a href="#label-labeler">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-labeler"><a href="#label-labeler"><code>labeler</code></a></h3>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:default </td><td>
 <p>uses implicit labels, where the tag is a child of the label tag</p>
 </td></tr><tr><td class='label'>:explicit </td><td>
@@ -1177,12 +1177,12 @@ end %&gt;</pre>
 
 <p>The :default and :explicit labelers respect the following options:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:label_position </td><td>
-<p>Can be set to :before or :after to place the label before or after the the input.</p>
+<p>Can be set to :before or :after to place the label before or after the input.</p>
 </td></tr><tr><td class='label'>:label_attr </td><td>
 <p>A hash of attributes to use for the label tag</p>
 </td></tr></tbody></table>
 
-<h3 id="label-wrapper"><code>wrapper</code><span><a href="#label-wrapper">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-wrapper"><a href="#label-wrapper"><code>wrapper</code></a></h3>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:default </td><td>
 <p>returns tag without wrapping</p>
 </td></tr><tr><td class='label'>:div </td><td>
@@ -1190,21 +1190,21 @@ end %&gt;</pre>
 </td></tr><tr><td class='label'>:fieldset </td><td>
 <p>wraps tags in a fieldset, mostly useful for accessible checkboxset and radioset inputs</p>
 </td></tr><tr><td class='label'>:fieldset_ol </td><td>
-<p>same as :li, but also sets <code>inputs_wrapper</code> to :fieldset_ol</p>
+<p>same as :li, but also sets <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> to :fieldset_ol</p>
 </td></tr><tr><td class='label'>:li </td><td>
 <p>wraps tag in li tag</p>
 </td></tr><tr><td class='label'>:ol </td><td>
-<p>same as :li, but also sets <code>inputs_wrapper</code> to :ol</p>
+<p>same as :li, but also sets <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> to :ol</p>
 </td></tr><tr><td class='label'>:p </td><td>
 <p>wraps tag in p tag</p>
 </td></tr><tr><td class='label'>:span </td><td>
 <p>wraps tag in span tag</p>
 </td></tr><tr><td class='label'>:table </td><td>
-<p>same as :trtd, but also sets <code>inputs_wrapper</code> to :table</p>
+<p>same as :trtd, but also sets <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> to :table</p>
 </td></tr><tr><td class='label'>:td </td><td>
 <p>wraps tag in a td tag</p>
 </td></tr><tr><td class='label'>:tr </td><td>
-<p>same as :td, but also sets <code>inputs_wrapper</code> to :tr</p>
+<p>same as :td, but also sets <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> to :tr</p>
 </td></tr><tr><td class='label'>:trtd </td><td>
 <p>wraps tag in a tr tag with a td for the label and a td for the tag, useful for lining up inputs with the :explicit labeler without CSS</p>
 </td></tr></tbody></table>
@@ -1214,7 +1214,7 @@ end %&gt;</pre>
 <p>A hash of attributes to use for the wrapping tag.</p>
 </td></tr></tbody></table>
 
-<h3 id="label-inputs_wrapper"><code>inputs_wrapper</code><span><a href="#label-inputs_wrapper">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-inputs_wrapper"><a href="#label-inputs_wrapper"><a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a></a></h3>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:default </td><td>
 <p>uses a fieldset to wrap inputs</p>
 </td></tr><tr><td class='label'>:div </td><td>
@@ -1241,12 +1241,12 @@ end %&gt;</pre>
 <p>A hash of attributes for the legend/caption tag.</p>
 </td></tr></tbody></table>
 
-<p>The :table inputs_wrapper also supports the following options:</p>
+<p>The :table <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> also supports the following options:</p>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:labels </td><td>
 <p>An array of labels, used to setup a row of table headers with the labels.</p>
 </td></tr></tbody></table>
 
-<h2 id="label-Configurations">Configurations<span><a href="#label-Configurations">&para;</a> <a href="#top">&uarr;</a></span></h2>
+<h2 id="label-Configurations"><a href="#label-Configurations">Configurations</a></h2>
 
 <p>You can associate a group of transformers into a configuration.  This allows you to specify a single :config option when creating a <code>Form</code> and have it automatically set all the related transformers.</p>
 
@@ -1254,7 +1254,7 @@ end %&gt;</pre>
 <table class="rdoc-list note-list"><tbody><tr><td class='label'>:default </td><td>
 <p>All <code>default</code> transformers</p>
 </td></tr><tr><td class='label'>:formtastic </td><td>
-<p><code>fieldset_ol</code> inputs_wrapper, <code>li</code> wrapper, <code>explicit</code> labeler</p>
+<p><code>fieldset_ol</code> <a href="lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a>, <code>li</code> wrapper, <code>explicit</code> labeler</p>
 </td></tr></tbody></table>
 
 <p>You can register and use your own configurations easily:</p>
@@ -1273,7 +1273,7 @@ end %&gt;</pre>
 <pre class="ruby"><span class="ruby-constant">Forme</span>.<span class="ruby-identifier">default_config</span> = <span class="ruby-value">:mine</span>
 </pre>
 
-<h3 id="label-Bootstrap+Support">Bootstrap Support<span><a href="#label-Bootstrap+Support">&para;</a> <a href="#top">&uarr;</a></span></h3>
+<h3 id="label-Bootstrap+Support"><a href="#label-Bootstrap+Support">Bootstrap Support</a></h3>
 
 <p><a href="../classes/Forme.html"><code>Forme</code></a> ships with support for Bootstrap 5 HTML formatting. This support is shipped in it’s own file, so if you don’t use it, you don’t pay the memory penalty for loading it.</p>
 
@@ -1287,7 +1287,7 @@ end %&gt;</pre>
 <span class="ruby-constant">Forme</span>.<span class="ruby-identifier">default_config</span> = <span class="ruby-value">:bs3</span>
 </pre>
 
-<h1 id="label-Other+Similar+Projects">Other Similar Projects<span><a href="#label-Other+Similar+Projects">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Other+Similar+Projects"><a href="#label-Other+Similar+Projects">Other Similar Projects</a></h1>
 
 <p>All of these have external dependencies:</p>
 <ol><li>
@@ -1302,11 +1302,11 @@ end %&gt;</pre>
 
 <p>Forme’s API draws a lot of inspiration from both Formtastic and simple_form.</p>
 
-<h1 id="label-License">License<span><a href="#label-License">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-License"><a href="#label-License">License</a></h1>
 
 <p>MIT</p>
 
-<h1 id="label-Author">Author<span><a href="#label-Author">&para;</a> <a href="#top">&uarr;</a></span></h1>
+<h1 id="label-Author"><a href="#label-Author">Author</a></h1>
 
 <p>Jeremy Evans &lt;code@jeremyevans.net&gt;</p>
 </div>

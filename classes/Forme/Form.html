@@ -510,13 +510,13 @@ Superclass:
 </div>
 <div class='description'>
 
-<p>Creates a tag using the <code>inputs_wrapper</code> (a fieldset by default), calls input on each element of <code>inputs</code>, and yields if given a block. You can use array arguments if you want inputs to be created with specific options:</p>
+<p>Creates a tag using the <a href="../../files/lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> (a fieldset by default), calls input on each element of <code>inputs</code>, and yields if given a block. You can use array arguments if you want inputs to be created with specific options:</p>
 
 <pre class="ruby"><span class="ruby-identifier">f</span>.<span class="ruby-identifier">inputs</span>([<span class="ruby-value">:field1</span>, <span class="ruby-value">:field2</span>])
 <span class="ruby-identifier">f</span>.<span class="ruby-identifier">inputs</span>([[<span class="ruby-value">:field1</span>, {<span class="ruby-value">:name</span><span class="ruby-operator">=&gt;</span><span class="ruby-string">&#39;foo&#39;</span>}], <span class="ruby-value">:field2</span>])
 </pre>
 
-<p>The given <code>opts</code> are passed to the <code>inputs_wrapper</code>, and the default <code>inputs_wrapper</code> supports a <code>:legend</code> option that is used to set the legend for the fieldset.</p>
+<p>The given <code>opts</code> are passed to the <a href="../../files/lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a>, and the default <a href="../../files/lib/forme/transformers/inputs_wrapper_rb.html">inputs_wrapper</a> supports a <code>:legend</code> option that is used to set the legend for the fieldset.</p>
 
 <p><code>opts</code> can also include transformer options itself (e.g. :wrapper), which override the form’s current transformer options for the duration of the block. The exception is the :inputs_wrapper transformer option, which affects the wrapper to use for this inputs call.  You can use the :nested_inputs_wrapper option to set the default :inputs_wrapper option for the duration of the block.</p>
 
@@ -752,9 +752,9 @@ Superclass:
 <span class="line-num">333</span>   <span class="ruby-identifier">copy_inputs_wrapper_from_wrapper</span>(<span class="ruby-identifier">opts</span>, <span class="ruby-ivar">@opts</span>)
 <span class="line-num">334</span>   <span class="ruby-keyword">yield</span>
 <span class="line-num">335</span> <span class="ruby-keyword">ensure</span>
-<span class="line-num">336</span>   <span class="ruby-comment"># :nocov:</span>
+<span class="line-num">336</span>   <span class="ruby-comment"># simplecov:disable</span>
 <span class="line-num">337</span>   <span class="ruby-ivar">@opts</span> = <span class="ruby-identifier">orig_opts</span> <span class="ruby-keyword">if</span> <span class="ruby-identifier">orig_opts</span>
-<span class="line-num">338</span>   <span class="ruby-comment"># :nocov:</span>
+<span class="line-num">338</span>   <span class="ruby-comment"># simplecov:enable</span>
 <span class="line-num">339</span> <span class="ruby-keyword">end</span></pre>
 </div>
 </div>
